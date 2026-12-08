@@ -22,7 +22,24 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://astu.edu.et/",
+        "host": "astu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -56,7 +73,24 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://aastu.edu.et/",
+        "host": "aastu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -90,7 +124,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.aau.edu.et/",
@@ -105,7 +142,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://eensat.aau.edu.et/",
@@ -120,7 +160,10 @@
         "subdomain": "eensat",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://elearning.aau.edu.et/",
@@ -135,7 +178,10 @@
         "subdomain": "elearning",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://humanrights.aau.edu.et/",
@@ -150,7 +196,10 @@
         "subdomain": "humanrights",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://jobs.aau.edu.et/",
@@ -165,7 +214,10 @@
         "subdomain": "jobs",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://portal.aau.edu.et/",
@@ -180,7 +232,108 @@
         "subdomain": "portal",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://areri.aau.edu.et/",
+        "host": "areri.aau.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://grants.aau.edu.et/",
+        "host": "grants.aau.edu.et",
+        "kind": "research",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://isims.aau.edu.et/",
+        "host": "isims.aau.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://trainisims.aau.edu.et/",
+        "host": "trainisims.aau.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.isims.aau.edu.et/",
+        "host": "www.isims.aau.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.portal.aau.edu.et/",
+        "host": "www.portal.aau.edu.et",
+        "kind": "student_portal",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.trainisims.aau.edu.et/",
+        "host": "www.trainisims.aau.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -221,7 +374,38 @@
         "publish": true,
         "aliases": [
           "www.adu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
+      },
+      {
+        "url": "https://mail.adu.edu.et/",
+        "host": "mail.adu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.mail.adu.edu.et/",
+        "host": "www.mail.adu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -262,6 +446,9 @@
         "publish": true,
         "aliases": [
           "www.aku.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       },
       {
@@ -277,7 +464,52 @@
         "subdomain": "mail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://cpanel.aku.edu.et/",
+        "host": "cpanel.aku.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webdisk.aku.edu.et/",
+        "host": "webdisk.aku.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webmail.aku.edu.et/",
+        "host": "webmail.aku.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -318,7 +550,24 @@
         "publish": true,
         "aliases": [
           "www.ambou.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
+      },
+      {
+        "url": "https://mail.ambou.edu.et/",
+        "host": "mail.ambou.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -356,7 +605,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.amu.edu.et/en/",
@@ -371,7 +623,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://elearning.amu.edu.et/",
@@ -386,7 +641,10 @@
         "subdomain": "elearning",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://smis.amu.edu.et/users/login",
@@ -401,7 +659,10 @@
         "subdomain": "smis",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://journals.amu.edu.et/",
@@ -416,7 +677,80 @@
         "subdomain": "survey",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://bbb.amu.edu.et/",
+        "host": "bbb.amu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://fmts.amu.edu.et/",
+        "host": "fmts.amu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://jku.amu.edu.et/",
+        "host": "jku.amu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://rdb.amu.edu.et/",
+        "host": "rdb.amu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://som.amu.edu.et/",
+        "host": "som.amu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -458,6 +792,9 @@
         "aliases": [
           "www.arsiun.edu.et",
           "mail.arsiun.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       },
       {
@@ -473,7 +810,10 @@
         "subdomain": "cpanel",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": false
+        "publish": false,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webdisk.arsiun.edu.et/",
@@ -488,7 +828,10 @@
         "subdomain": "ebdisk",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webmail.arsiun.edu.et/",
@@ -503,7 +846,52 @@
         "subdomain": "ebmail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://autodiscover.arsiun.edu.et/",
+        "host": "autodiscover.arsiun.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://ict.arsiun.edu.et/",
+        "host": "ict.arsiun.edu.et",
+        "kind": "ict_unit",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.mail.arsiun.edu.et/",
+        "host": "www.mail.arsiun.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -544,6 +932,9 @@
         "publish": true,
         "aliases": [
           "www.asu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       }
     ],
@@ -582,7 +973,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.bdu.edu.et/",
@@ -597,7 +991,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": null,
@@ -635,7 +1032,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.bongau.edu.et/",
@@ -650,7 +1050,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": null,
@@ -685,7 +1088,36 @@
     "domains": [
       "bulehorauniversity.com"
     ],
-    "surfaces": [],
+    "surfaces": [
+      {
+        "url": "https://bulehorauniversity.com/",
+        "host": "bulehorauniversity.com",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.bulehorauniversity.com/",
+        "host": "www.bulehorauniversity.com",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      }
+    ],
     "domain_verified": null,
     "dns": {
       "bulehorauniversity.com": {
@@ -731,7 +1163,24 @@
         "publish": true,
         "aliases": [
           "www.dbu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
+      },
+      {
+        "url": "https://mail.dbu.edu.et/",
+        "host": "mail.dbu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -755,7 +1204,78 @@
     "domains": [
       "dmu.edu.et"
     ],
-    "surfaces": [],
+    "surfaces": [
+      {
+        "url": "https://cp.dmu.edu.et/",
+        "host": "cp.dmu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://dmu.edu.et/",
+        "host": "dmu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://mail.dmu.edu.et/",
+        "host": "mail.dmu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.dmu.edu.et/",
+        "host": "www.dmu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.mail.dmu.edu.et/",
+        "host": "www.mail.dmu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      }
+    ],
     "domain_verified": null,
     "dns": {
       "dmu.edu.et": {
@@ -794,6 +1314,9 @@
         "publish": true,
         "aliases": [
           "www.dtu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       },
       {
@@ -809,7 +1332,10 @@
         "subdomain": "cpanel",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": false
+        "publish": false,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://hrm.dtu.edu.et/",
@@ -824,7 +1350,10 @@
         "subdomain": "hrm",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://m.dtu.edu.et/",
@@ -839,7 +1368,10 @@
         "subdomain": "m",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://mail.dtu.edu.et/",
@@ -854,7 +1386,10 @@
         "subdomain": "mail",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webdisk.dtu.edu.et/",
@@ -869,7 +1404,80 @@
         "subdomain": "ebdisk",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://autodiscover.dtu.edu.et/",
+        "host": "autodiscover.dtu.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webmail.dtu.edu.et/",
+        "host": "webmail.dtu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.hrm.dtu.edu.et/",
+        "host": "www.hrm.dtu.edu.et",
+        "kind": "staff_portal",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.m.dtu.edu.et/",
+        "host": "www.m.dtu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.mail.dtu.edu.et/",
+        "host": "www.mail.dtu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": "2026-12-08",
@@ -907,7 +1515,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.dadu.edu.et/",
@@ -922,7 +1533,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": "2026-12-08",
@@ -963,6 +1577,9 @@
         "publish": true,
         "aliases": [
           "www.du.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       }
     ],
@@ -1001,7 +1618,24 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://ddu.edu.et/",
+        "host": "ddu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -1021,7 +1655,36 @@
     "domains": [
       "ecsc.edu.et"
     ],
-    "surfaces": [],
+    "surfaces": [
+      {
+        "url": "https://ecsc.edu.et/",
+        "host": "ecsc.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.ecsc.edu.et/",
+        "host": "www.ecsc.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      }
+    ],
     "domain_verified": null,
     "dns": {
       "ecsc.edu.et": {
@@ -1067,6 +1730,9 @@
         "publish": true,
         "aliases": [
           "www.epu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       }
     ],
@@ -1105,7 +1771,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.gmu.edu.et/",
@@ -1120,7 +1789,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://cpanel.gmu.edu.et/",
@@ -1135,7 +1807,10 @@
         "subdomain": "cpanel",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": false
+        "publish": false,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://mail.gmu.edu.et/",
@@ -1150,7 +1825,10 @@
         "subdomain": "mail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webdisk.gmu.edu.et/",
@@ -1165,7 +1843,10 @@
         "subdomain": "ebdisk",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webmail.gmu.edu.et/",
@@ -1180,7 +1861,24 @@
         "subdomain": "ebmail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://autodiscover.gmu.edu.et/",
+        "host": "autodiscover.gmu.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -1218,7 +1916,24 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://haramaya.edu.et/",
+        "host": "haramaya.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -1252,7 +1967,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.hu.edu.et/",
@@ -1267,7 +1985,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "http://mail.hu.edu.et/",
@@ -1284,7 +2005,10 @@
         "hosted_provider": "google",
         "publish": true,
         "redirects_offsite_to": "https://www.google.com/a/hu.edu.et/ServiceLogin?service=mail&passive=true&continue=https://mail.google.com/mail/&ss=1&ltmpl=default&ltmplcache=2&emr=1&osid=1",
-        "offsite_provider_host": "www.google.com"
+        "offsite_provider_host": "www.google.com",
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://research.hu.edu.et/",
@@ -1299,7 +2023,10 @@
         "subdomain": "research",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://sis.hu.edu.et/",
@@ -1314,7 +2041,10 @@
         "subdomain": "sis",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": null,
@@ -1356,6 +2086,9 @@
         "aliases": [
           "www.inu.edu.et",
           "mail.inu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       },
       {
@@ -1371,7 +2104,10 @@
         "subdomain": "cpanel",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": false
+        "publish": false,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webdisk.inu.edu.et/",
@@ -1386,7 +2122,10 @@
         "subdomain": "ebdisk",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webmail.inu.edu.et/",
@@ -1401,7 +2140,24 @@
         "subdomain": "ebmail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://autodiscover.inu.edu.et/",
+        "host": "autodiscover.inu.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -1439,7 +2195,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.jju.edu.et/",
@@ -1454,7 +2213,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://careercenter.jju.edu.et/",
@@ -1469,7 +2231,10 @@
         "subdomain": "careercenter",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://ccapp.jju.edu.et/",
@@ -1484,7 +2249,10 @@
         "subdomain": "ccapp",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://conference.jju.edu.et/",
@@ -1499,7 +2267,10 @@
         "subdomain": "conference",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://cpanel.jju.edu.et/",
@@ -1514,7 +2285,10 @@
         "subdomain": "cpanel",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": false
+        "publish": false,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://mail.jju.edu.et/",
@@ -1529,7 +2303,10 @@
         "subdomain": "mail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://trackict.jju.edu.et/",
@@ -1544,7 +2321,10 @@
         "subdomain": "trackict",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webdisk.jju.edu.et/",
@@ -1559,7 +2339,10 @@
         "subdomain": "ebdisk",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webmail.jju.edu.et/",
@@ -1574,7 +2357,10 @@
         "subdomain": "ebmail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.careercenter.jju.edu.et/",
@@ -1589,7 +2375,10 @@
         "subdomain": "careercenter",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.ccapp.jju.edu.et/",
@@ -1604,7 +2393,10 @@
         "subdomain": "ccapp",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.conference.jju.edu.et/",
@@ -1619,7 +2411,10 @@
         "subdomain": "conference",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.trackict.jju.edu.et/",
@@ -1634,7 +2429,108 @@
         "subdomain": "trackict",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://autodiscover.jju.edu.et/",
+        "host": "autodiscover.jju.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://ois.jju.edu.et/",
+        "host": "ois.jju.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://osi.jju.edu.et/",
+        "host": "osi.jju.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://studentinfo.jju.edu.et/",
+        "host": "studentinfo.jju.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.ois.jju.edu.et/",
+        "host": "www.ois.jju.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.osi.jju.edu.et/",
+        "host": "www.osi.jju.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.studentinfo.jju.edu.et/",
+        "host": "www.studentinfo.jju.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -1675,7 +2571,38 @@
         "publish": true,
         "aliases": [
           "www.ju.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
+      },
+      {
+        "url": "https://mail.ju.edu.et/",
+        "host": "mail.ju.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://placement.ju.edu.et/",
+        "host": "placement.ju.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -1716,6 +2643,9 @@
         "publish": true,
         "aliases": [
           "www.jku.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       }
     ],
@@ -1759,6 +2689,9 @@
         "aliases": [
           "kdu.edu.et",
           "www.kdu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       },
       {
@@ -1774,7 +2707,10 @@
         "subdomain": "cpanel",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": false
+        "publish": false,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://mail.kdu.edu.et/",
@@ -1789,7 +2725,10 @@
         "subdomain": "mail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webdisk.kdu.edu.et/",
@@ -1804,7 +2743,10 @@
         "subdomain": "ebdisk",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webmail.kdu.edu.et/",
@@ -1819,7 +2761,38 @@
         "subdomain": "ebmail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://www.uok.edu.et/",
+        "host": "www.uok.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://autodiscover.kdu.edu.et/",
+        "host": "autodiscover.kdu.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": "2026-12-08",
@@ -1860,6 +2833,9 @@
         "publish": true,
         "aliases": [
           "www.kue.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       }
     ],
@@ -1898,7 +2874,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.mwu.edu.et/",
@@ -1913,7 +2892,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://estudent.mwu.edu.et/auth/login",
@@ -1928,7 +2910,10 @@
         "subdomain": "estudent",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": null,
@@ -1969,6 +2954,9 @@
         "publish": true,
         "aliases": [
           "www.mkau.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       }
     ],
@@ -2007,7 +2995,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.mu.edu.et/",
@@ -2022,7 +3013,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": null,
@@ -2061,7 +3055,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.meu.edu.et/",
@@ -2076,7 +3073,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://autodiscover.meu.edu.et/",
@@ -2091,7 +3091,10 @@
         "subdomain": "autodiscover",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://cpanel.meu.edu.et/",
@@ -2106,7 +3109,10 @@
         "subdomain": "cpanel",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": false
+        "publish": false,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://gdas.meu.edu.et/",
@@ -2121,7 +3127,10 @@
         "subdomain": "gdas",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://ict.meu.edu.et/",
@@ -2136,7 +3145,10 @@
         "subdomain": "ict",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://irs.meu.edu.et/",
@@ -2151,7 +3163,10 @@
         "subdomain": "irs",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webmail.meu.edu.et/",
@@ -2170,6 +3185,9 @@
         "aliases": [
           "webmail.meu.edu.et",
           "www.m.meu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       },
       {
@@ -2185,7 +3203,10 @@
         "subdomain": "mail.ict",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://mail.meu.edu.et/",
@@ -2200,7 +3221,10 @@
         "subdomain": "mail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://meuirs.meu.edu.et/",
@@ -2215,7 +3239,10 @@
         "subdomain": "meuirs",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://repsys.meu.edu.et/",
@@ -2230,7 +3257,10 @@
         "subdomain": "repsys",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webdisk.meu.edu.et/",
@@ -2245,7 +3275,10 @@
         "subdomain": "ebdisk",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.gdas.meu.edu.et/",
@@ -2260,7 +3293,10 @@
         "subdomain": "gdas",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.ict.meu.edu.et/",
@@ -2275,7 +3311,10 @@
         "subdomain": "ict",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.irs.meu.edu.et/",
@@ -2290,7 +3329,10 @@
         "subdomain": "irs",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.meuirs.meu.edu.et/",
@@ -2305,7 +3347,10 @@
         "subdomain": "meuirs",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.repsys.meu.edu.et/",
@@ -2320,7 +3365,248 @@
         "subdomain": "repsys",
         "ct_issued_but_absent": true,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://irss.meu.edu.et/",
+        "host": "irss.meu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://maintenance.meu.edu.et/",
+        "host": "maintenance.meu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://meugdas.meu.edu.et/",
+        "host": "meugdas.meu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://research.meu.edu.et/",
+        "host": "research.meu.edu.et",
+        "kind": "research",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://student.meu.edu.et/",
+        "host": "student.meu.edu.et",
+        "kind": "student_portal",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.irss.meu.edu.et/",
+        "host": "www.irss.meu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.maintenance.meu.edu.et/",
+        "host": "www.maintenance.meu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.meugdas.meu.edu.et/",
+        "host": "www.meugdas.meu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.research.meu.edu.et/",
+        "host": "www.research.meu.edu.et",
+        "kind": "research",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.student.meu.edu.et/",
+        "host": "www.student.meu.edu.et",
+        "kind": "student_portal",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://autodiscover.meustudent.edu.et/",
+        "host": "autodiscover.meustudent.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://cpanel.meustudent.edu.et/",
+        "host": "cpanel.meustudent.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://mail.meustudent.edu.et/",
+        "host": "mail.meustudent.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://meustudent.edu.et/",
+        "host": "meustudent.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webdisk.meustudent.edu.et/",
+        "host": "webdisk.meustudent.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webmail.meustudent.edu.et/",
+        "host": "webmail.meustudent.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.meustudent.edu.et/",
+        "host": "www.meustudent.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": "2026-12-08",
@@ -2362,7 +3648,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.mtu.edu.et/",
@@ -2377,7 +3666,122 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://cpanel.mtu.edu.et/",
+        "host": "cpanel.mtu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://mail.mtu.edu.et/",
+        "host": "mail.mtu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://studentinfo.mtu.edu.et/",
+        "host": "studentinfo.mtu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://studinfo.mtu.edu.et/",
+        "host": "studinfo.mtu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webdisk.mtu.edu.et/",
+        "host": "webdisk.mtu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webmail.mtu.edu.et/",
+        "host": "webmail.mtu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.studentinfo.mtu.edu.et/",
+        "host": "www.studentinfo.mtu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.studinfo.mtu.edu.et/",
+        "host": "www.studinfo.mtu.edu.et",
+        "kind": "other",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -2401,7 +3805,106 @@
     "domains": [
       "obu.edu.et"
     ],
-    "surfaces": [],
+    "surfaces": [
+      {
+        "url": "https://autodiscover.obu.edu.et/",
+        "host": "autodiscover.obu.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://cpanel.obu.edu.et/",
+        "host": "cpanel.obu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://mail.obu.edu.et/",
+        "host": "mail.obu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://obu.edu.et/",
+        "host": "obu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webdisk.obu.edu.et/",
+        "host": "webdisk.obu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webmail.obu.edu.et/",
+        "host": "webmail.obu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.obu.edu.et/",
+        "host": "www.obu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      }
+    ],
     "domain_verified": null,
     "dns": {
       "obu.edu.et": {
@@ -2437,7 +3940,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.osu.edu.et/",
@@ -2452,7 +3958,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://mail.osu.edu.et/",
@@ -2467,7 +3976,10 @@
         "subdomain": "mail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": "2026-12-08",
@@ -2508,6 +4020,9 @@
         "publish": true,
         "aliases": [
           "www.rayu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       }
     ],
@@ -2546,7 +4061,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.slu.edu.et/",
@@ -2561,7 +4079,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": "2026-12-08",
@@ -2603,6 +4124,9 @@
         "aliases": [
           "www.su.edu.et",
           "mail.su.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       },
       {
@@ -2618,7 +4142,10 @@
         "subdomain": "autodiscover",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://cpanel.su.edu.et/",
@@ -2633,7 +4160,10 @@
         "subdomain": "cpanel",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": false
+        "publish": false,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webdisk.su.edu.et/",
@@ -2648,7 +4178,10 @@
         "subdomain": "ebdisk",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://webmail.su.edu.et/",
@@ -2663,7 +4196,10 @@
         "subdomain": "ebmail",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": null,
@@ -2704,6 +4240,9 @@
         "publish": true,
         "aliases": [
           "www.uog.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       },
       {
@@ -2719,7 +4258,38 @@
         "subdomain": "moodle",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://mail.uog.edu.et/",
+        "host": "mail.uog.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.mail.uog.edu.et/",
+        "host": "www.mail.uog.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -2743,7 +4313,36 @@
     "domains": [
       "wcu.edu.et"
     ],
-    "surfaces": [],
+    "surfaces": [
+      {
+        "url": "https://wcu.edu.et/",
+        "host": "wcu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.wcu.edu.et/",
+        "host": "www.wcu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      }
+    ],
     "domain_verified": "2026-12-08",
     "dns": {
       "wcu.edu.et": {
@@ -2781,7 +4380,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.wru.edu.et/",
@@ -2796,7 +4398,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": null,
@@ -2820,7 +4425,36 @@
     "domains": [
       "wsu.edu.et"
     ],
-    "surfaces": [],
+    "surfaces": [
+      {
+        "url": "https://wsu.edu.et/",
+        "host": "wsu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.wsu.edu.et/",
+        "host": "www.wsu.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      }
+    ],
     "domain_verified": null,
     "dns": {
       "wsu.edu.et": {
@@ -2855,6 +4489,9 @@
         "publish": true,
         "aliases": [
           "www.wldu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
       }
     ],
@@ -2893,7 +4530,94 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
+      },
+      {
+        "url": "https://autodiscover.wku.edu.et/",
+        "host": "autodiscover.wku.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://cpanel.wku.edu.et/",
+        "host": "cpanel.wku.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://mail.wku.edu.et/",
+        "host": "mail.wku.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webdisk.wku.edu.et/",
+        "host": "webdisk.wku.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webmail.wku.edu.et/",
+        "host": "webmail.wku.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://wku.edu.et/",
+        "host": "wku.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
       }
     ],
     "domain_verified": null,
@@ -2927,7 +4651,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       },
       {
         "url": "https://www.wollegauniversity.edu.et/",
@@ -2942,7 +4669,10 @@
         "subdomain": "@",
         "ct_issued_but_absent": false,
         "hosted_provider": null,
-        "publish": true
+        "publish": true,
+        "verified_from": [
+          "sandbox/outside-ET"
+        ]
       }
     ],
     "domain_verified": "2026-12-08",
@@ -2964,7 +4694,8 @@
     "city": "Dessie",
     "region": "Amhara",
     "domains": [
-      "wu.edu.et"
+      "wu.edu.et",
+      "wuhrm.edu.et"
     ],
     "surfaces": [
       {
@@ -2983,7 +4714,136 @@
         "publish": true,
         "aliases": [
           "www.wu.edu.et"
+        ],
+        "verified_from": [
+          "sandbox/outside-ET"
         ]
+      },
+      {
+        "url": "https://autodiscover.wu.edu.et/",
+        "host": "autodiscover.wu.edu.et",
+        "kind": "autodiscover",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://cpanel.wu.edu.et/",
+        "host": "cpanel.wu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://ir.wu.edu.et/",
+        "host": "ir.wu.edu.et",
+        "kind": "repository",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://mail.wu.edu.et/",
+        "host": "mail.wu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webdisk.wu.edu.et/",
+        "host": "webdisk.wu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": false,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://webmail.wu.edu.et/",
+        "host": "webmail.wu.edu.et",
+        "kind": "email_login",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://www.ir.wu.edu.et/",
+        "host": "www.ir.wu.edu.et",
+        "kind": "repository",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+      },
+      {
+        "url": "https://wuhrm.edu.et/",
+        "host": "wuhrm.edu.et",
+        "kind": "staff_portal",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside | human resource system, identified by the site owner"
+      },
+      {
+        "url": "https://www.wuhrm.edu.et/",
+        "host": "www.wuhrm.edu.et",
+        "kind": "staff_portal",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside | human resource system, identified by the site owner"
       }
     ],
     "domain_verified": null,

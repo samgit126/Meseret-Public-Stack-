@@ -252,6 +252,7 @@ class Capturer:
         reqs, resp_headers, redirects = [], {}, []
         first_host = urllib.parse.urlparse(url).hostname or ""
         apex = registrable(first_host)
+        own = {registrable(d) for d in inst.get("domains", [])} | {apex}
         loaded = {"done": False}
 
         def on_request(r):
@@ -261,7 +262,7 @@ class Capturer:
                 reqs.append({"host": h, "registrable": registrable(h),
                              "path": (pr.path or "") + ("?" + pr.query if pr.query else ""),
                              "resource_type": r.resource_type, "method": r.method,
-                             "third_party": registrable(h) != apex,
+                             "third_party": registrable(h) not in own,
                              "blocking": r.resource_type in BLOCKING_TYPES,
                              "before_load": not loaded["done"],
                              "scheme": pr.scheme})
@@ -308,7 +309,11 @@ class Capturer:
              "on_authenticated_surface": surf.get("kind") in (
                  "student_portal", "staff_portal", "email_login", "payment")}
             for h, v in sorted(agg.items())]
-        rec["first_party_requests"] = sum(1 for r in reqs if not r["third_party"])
+        rec["first_party_requests"] = sum(
+            1 for r in reqs if registrable(r["host"]) == apex)
+        rec["related_party_requests"] = sorted({
+            r["host"] for r in reqs
+            if not r["third_party"] and registrable(r["host"]) != apex})
         rec["insecure_subresources"] = sum(
             1 for r in reqs if r["scheme"] == "http" and r["resource_type"] != "document")
 

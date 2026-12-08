@@ -18,7 +18,7 @@ Two numbers per institution:
 
 ## Status
 
-Prototype. Registry of [N] institutions, [M] verified service surfaces.
+Prototype. Registry of 41 institutions, 115 verified service surfaces, 8 withheld by publication policy.
 Dashboard: [URL]
 Dataset: [link to the release]
 Method: [METHOD.md](METHOD.md)
