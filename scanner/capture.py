@@ -36,6 +36,10 @@ BLOCKING_TYPES = {"document", "stylesheet", "script", "font"}
 
 SKIP_KINDS = {"infrastructure_control"}
 
+# Protocol endpoints, not web pages. The finding is in DNS and the certificate, so
+# loading them in a browser only buys a timeout.
+DNS_ONLY_KINDS = {"autodiscover"}
+
 LIB_FROM_URL = [
     (r"jquery[.-]?(?:min\.)?(\d+\.\d+(?:\.\d+)?)", "jquery"),
     (r"bootstrap[./-](\d+\.\d+(?:\.\d+)?)", "bootstrap"),
@@ -249,7 +253,27 @@ class Capturer:
             rec.update(robots_allowed=False, skipped="robots.txt")
             return rec
 
-        reqs, resp_headers, redirects = [], {}, []
+        first_host0 = urllib.parse.urlparse(url).hostname or ""
+        rec["origin"] = origin_info(first_host0)
+        rec["surface_scheme"] = urllib.parse.urlparse(url).scheme
+
+        # A hostname that no longer resolves but once held a certificate is a finding in
+        # its own right: the service existed, and nothing cleaned up after it.
+        if not rec["origin"].get("ip"):
+            rec["resolution"] = "nxdomain" if rec["origin"].get("error") == "gaierror" else "dns_error"
+            rec["ct_issued_but_unresolved"] = surf.get("discovered_via") == "certificate_transparency"
+            rec["skipped"] = "does not resolve"
+            rec["tls"] = {"checked": False, "reason": "host does not resolve"}
+            return rec
+        rec["resolution"] = "resolved"
+
+        if surf.get("kind") in DNS_ONLY_KINDS:
+            rec["skipped"] = "protocol endpoint, resolved and TLS read but not loaded"
+            rec["tls"] = tls_info(first_host0)
+            rec["tls"]["attempted_on"] = f"{first_host0}:443"
+            return rec
+
+        reqs, failed, resp_headers, redirects = [], collections.Counter(), {}, []
         first_host = urllib.parse.urlparse(url).hostname or ""
         apex = registrable(first_host)
         own = {registrable(d) for d in inst.get("domains", [])} | {apex}
@@ -271,7 +295,16 @@ class Capturer:
             except Exception:
                 pass
 
+        def on_failed(r):
+            try:
+                h = urllib.parse.urlparse(r.url).hostname or ""
+                if h:
+                    failed[h] += 1
+            except Exception:
+                pass
+
         page.on("request", on_request)
+        page.on("requestfailed", on_failed)
         try:
             resp = page.goto(url, wait_until="load", timeout=self.args.timeout * 1000)
             loaded["done"] = True
@@ -293,6 +326,7 @@ class Capturer:
             probe = {"libs": [], "generator": None, "forms": [], "storage": {}}
         finally:
             page.remove_listener("request", on_request)
+            page.remove_listener("requestfailed", on_failed)
 
         # third party hosts, aggregated
         agg = collections.defaultdict(lambda: {"requests": 0, "blocking": 0, "types": set()})
@@ -305,6 +339,9 @@ class Capturer:
             a["types"].add(r["resource_type"])
         rec["third_party_requests"] = [
             {"host": h, "registrable": registrable(h), "requests": v["requests"],
+             "failed_requests": failed.get(h, 0),
+             # referenced by the page but unreachable: a broken dependency, not a live one
+             "broken": failed.get(h, 0) >= v["requests"],
              "blocking": v["blocking"] > 0, "resource_types": sorted(v["types"]),
              # owner, owner_country and category are filled by the classifier, not here
              "owner": None, "owner_country": None, "category": None,
@@ -313,6 +350,9 @@ class Capturer:
             for h, v in sorted(agg.items())]
         rec["first_party_requests"] = sum(
             1 for r in reqs if registrable(r["host"]) == apex)
+        rec["broken_references"] = sorted({
+            r["host"] for r in reqs if failed.get(r["host"], 0) >= 1
+            and failed.get(r["host"], 0) >= sum(1 for q in reqs if q["host"] == r["host"])})
         rec["related_party_requests"] = sorted({
             r["host"] for r in reqs
             if not r["third_party"] and registrable(r["host"]) != apex})
@@ -341,13 +381,10 @@ class Capturer:
         rec["offsite_form_targets"] = [
             a for a in probe.get("forms", [])
             if registrable(urllib.parse.urlparse(a).hostname or "") != apex]
-        # Always attempt TLS on the surface host, even when the registry URL is http.
-        # "serves http and has no TLS at all" and "serves http but 443 answers" are
-        # different facts and the dataset should be able to tell them apart.
-        rec["surface_scheme"] = urllib.parse.urlparse(url).scheme
+        # Attempt TLS on the surface host even when the registry URL is http: "no TLS at
+        # all" and "serves http while 443 answers" are different facts.
         rec["tls"] = tls_info(first_host)
         rec["tls"]["attempted_on"] = f"{first_host}:443"
-        rec["origin"] = origin_info(first_host)
         rec["redirect_chain"] = list(reversed(redirects))
         return rec
 
@@ -386,7 +423,7 @@ def main():
     ap.add_argument("--kinds", help="comma separated surface kinds to include")
     ap.add_argument("--delay", type=float, default=3.0, help="seconds between pages on one host")
     ap.add_argument("--settle", type=float, default=2.0, help="seconds to keep recording after load")
-    ap.add_argument("--timeout", type=int, default=45)
+    ap.add_argument("--timeout", type=int, default=30)
     ap.add_argument("--workers", type=int, default=3, help="institutions in parallel, never hosts")
     ap.add_argument("--limit", type=int)
     ap.add_argument("--skip-done", action="store_true", help="skip URLs already scanned today")

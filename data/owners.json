@@ -1,0 +1,593 @@
+{
+  "version": "0.1",
+  "note": "Host to owner, country, category and the self-hostable alternative. Exact match beats suffix match; the longest matching suffix wins. Corrections welcome by pull request: the point of this file is that it is arguable in public.",
+  "categories": [
+    "ads",
+    "ai_api",
+    "analytics",
+    "captcha",
+    "cdn",
+    "chat_widget",
+    "email_provider",
+    "fonts",
+    "ip_lookup",
+    "map",
+    "other",
+    "payment",
+    "security_proxy",
+    "social_embed",
+    "tag_manager",
+    "unclassified",
+    "video"
+  ],
+  "rules": [
+    {
+      "match": "fonts.googleapis.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "fonts",
+      "alternative": "Self-host the woff2 files. Fontsource packages them, or download from the foundry."
+    },
+    {
+      "match": "fonts.gstatic.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "fonts",
+      "alternative": "Self-host the woff2 files."
+    },
+    {
+      "match": "maps.googleapis.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "map",
+      "alternative": "MapLibre GL with OpenStreetMap or a national tile source."
+    },
+    {
+      "match": "maps.google.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "map",
+      "alternative": "MapLibre GL with OpenStreetMap."
+    },
+    {
+      "match": "maps.gstatic.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "map",
+      "alternative": "MapLibre GL with OpenStreetMap."
+    },
+    {
+      "match": "www.google-analytics.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "analytics",
+      "alternative": "Matomo or Plausible, self-hosted. Both run on one small server."
+    },
+    {
+      "match": "analytics.google.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "analytics",
+      "alternative": "Matomo or Plausible, self-hosted."
+    },
+    {
+      "match": "www.googletagmanager.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "tag_manager",
+      "alternative": "Remove it, or self-host Matomo Tag Manager."
+    },
+    {
+      "match": "www.google.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "other",
+      "alternative": "Depends on what is being loaded: search box, reCAPTCHA or a Maps iframe."
+    },
+    {
+      "match": "www.gstatic.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Vendor the asset into the site."
+    },
+    {
+      "match": "ajax.googleapis.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Vendor the library and serve it from the institution's own host."
+    },
+    {
+      "match": "www.recaptcha.net",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "captcha",
+      "alternative": "Altcha or Friendly Captcha. Both self-host and neither profiles the visitor."
+    },
+    {
+      "suffix": "doubleclick.net",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "ads",
+      "alternative": "Remove. There is no public-interest reason for ad tech on a public service."
+    },
+    {
+      "suffix": "googlesyndication.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "ads",
+      "alternative": "Remove."
+    },
+    {
+      "suffix": "googleadservices.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "ads",
+      "alternative": "Remove."
+    },
+    {
+      "match": "www.youtube.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "video",
+      "alternative": "A click-to-load facade such as lite-youtube, so nothing loads until asked. PeerTube for material the institution owns."
+    },
+    {
+      "match": "www.youtube-nocookie.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "video",
+      "alternative": "A click-to-load facade, or PeerTube."
+    },
+    {
+      "suffix": "ytimg.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "video",
+      "alternative": "A click-to-load facade."
+    },
+    {
+      "match": "accounts.google.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "email_provider",
+      "alternative": "Keycloak or Authentik for institutional sign-in."
+    },
+    {
+      "match": "mail.google.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "email_provider",
+      "alternative": "A national or institutional mail service. This is a procurement decision, not a code change."
+    },
+    {
+      "suffix": "gstatic.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Vendor the asset."
+    },
+    {
+      "suffix": "googleapis.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Depends on the API. Check which one before replacing."
+    },
+    {
+      "suffix": "office.com",
+      "owner": "Microsoft",
+      "owner_country": "US",
+      "category": "email_provider",
+      "alternative": "A national or institutional mail service. Procurement, not code."
+    },
+    {
+      "suffix": "outlook.com",
+      "owner": "Microsoft",
+      "owner_country": "US",
+      "category": "email_provider",
+      "alternative": "A national or institutional mail service."
+    },
+    {
+      "suffix": "office365.com",
+      "owner": "Microsoft",
+      "owner_country": "US",
+      "category": "email_provider",
+      "alternative": "A national or institutional mail service."
+    },
+    {
+      "suffix": "microsoftonline.com",
+      "owner": "Microsoft",
+      "owner_country": "US",
+      "category": "email_provider",
+      "alternative": "Keycloak or Authentik for institutional sign-in."
+    },
+    {
+      "suffix": "bing.com",
+      "owner": "Microsoft",
+      "owner_country": "US",
+      "category": "other",
+      "alternative": "Remove."
+    },
+    {
+      "suffix": "facebook.com",
+      "owner": "Meta",
+      "owner_country": "US",
+      "category": "social_embed",
+      "alternative": "A plain link. An embedded widget reports every visitor to Meta."
+    },
+    {
+      "suffix": "facebook.net",
+      "owner": "Meta",
+      "owner_country": "US",
+      "category": "social_embed",
+      "alternative": "A plain link."
+    },
+    {
+      "suffix": "fbcdn.net",
+      "owner": "Meta",
+      "owner_country": "US",
+      "category": "social_embed",
+      "alternative": "Host the image."
+    },
+    {
+      "suffix": "instagram.com",
+      "owner": "Meta",
+      "owner_country": "US",
+      "category": "social_embed",
+      "alternative": "A plain link."
+    },
+    {
+      "suffix": "twitter.com",
+      "owner": "X",
+      "owner_country": "US",
+      "category": "social_embed",
+      "alternative": "A plain link."
+    },
+    {
+      "suffix": "x.com",
+      "owner": "X",
+      "owner_country": "US",
+      "category": "social_embed",
+      "alternative": "A plain link."
+    },
+    {
+      "suffix": "linkedin.com",
+      "owner": "Microsoft",
+      "owner_country": "US",
+      "category": "social_embed",
+      "alternative": "A plain link."
+    },
+    {
+      "suffix": "t.me",
+      "owner": "Telegram",
+      "owner_country": "AE",
+      "category": "social_embed",
+      "alternative": "A plain link."
+    },
+    {
+      "suffix": "cloudflare.com",
+      "owner": "Cloudflare",
+      "owner_country": "US",
+      "category": "security_proxy",
+      "alternative": "Keep if it is doing real work, but note that all traffic is terminated abroad."
+    },
+    {
+      "suffix": "cloudflareinsights.com",
+      "owner": "Cloudflare",
+      "owner_country": "US",
+      "category": "analytics",
+      "alternative": "Turn off, or use self-hosted Matomo."
+    },
+    {
+      "suffix": "cdnjs.cloudflare.com",
+      "owner": "Cloudflare",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Vendor the library into the repository and serve it locally."
+    },
+    {
+      "suffix": "jsdelivr.net",
+      "owner": "jsDelivr",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Vendor the library."
+    },
+    {
+      "suffix": "unpkg.com",
+      "owner": "Cloudflare",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Vendor the library."
+    },
+    {
+      "suffix": "bootstrapcdn.com",
+      "owner": "Bootstrap",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Vendor Bootstrap."
+    },
+    {
+      "suffix": "jquery.com",
+      "owner": "jQuery Foundation",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Vendor jQuery."
+    },
+    {
+      "suffix": "fontawesome.com",
+      "owner": "Fonticons",
+      "owner_country": "US",
+      "category": "fonts",
+      "alternative": "Self-host the icon font, or switch to an SVG icon set."
+    },
+    {
+      "suffix": "typekit.net",
+      "owner": "Adobe",
+      "owner_country": "US",
+      "category": "fonts",
+      "alternative": "Self-host the font."
+    },
+    {
+      "suffix": "hotjar.com",
+      "owner": "Hotjar",
+      "owner_country": "MT",
+      "category": "analytics",
+      "alternative": "Remove. Session recording on a public service records the public."
+    },
+    {
+      "suffix": "clarity.ms",
+      "owner": "Microsoft",
+      "owner_country": "US",
+      "category": "analytics",
+      "alternative": "Remove. Session recording on a public service records the public."
+    },
+    {
+      "suffix": "tawk.to",
+      "owner": "Tawk.to",
+      "owner_country": "US",
+      "category": "chat_widget",
+      "alternative": "Chatwoot, self-hosted."
+    },
+    {
+      "suffix": "zendesk.com",
+      "owner": "Zendesk",
+      "owner_country": "US",
+      "category": "chat_widget",
+      "alternative": "Chatwoot or Zammad, self-hosted."
+    },
+    {
+      "suffix": "intercom.io",
+      "owner": "Intercom",
+      "owner_country": "US",
+      "category": "chat_widget",
+      "alternative": "Chatwoot, self-hosted."
+    },
+    {
+      "suffix": "crisp.chat",
+      "owner": "Crisp",
+      "owner_country": "FR",
+      "category": "chat_widget",
+      "alternative": "Chatwoot, self-hosted."
+    },
+    {
+      "suffix": "ipify.org",
+      "owner": "ipify",
+      "owner_country": "US",
+      "category": "ip_lookup",
+      "alternative": "Read the client address on the server. Asking a foreign service for the visitor's IP tells that service who visited."
+    },
+    {
+      "suffix": "ipapi.co",
+      "owner": "ipapi",
+      "owner_country": "US",
+      "category": "ip_lookup",
+      "alternative": "Read the client address on the server."
+    },
+    {
+      "suffix": "ipinfo.io",
+      "owner": "IPinfo",
+      "owner_country": "US",
+      "category": "ip_lookup",
+      "alternative": "Read the client address on the server."
+    },
+    {
+      "suffix": "openai.com",
+      "owner": "OpenAI",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "A model run on infrastructure the institution controls, or none."
+    },
+    {
+      "suffix": "oaistatic.com",
+      "owner": "OpenAI",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "A model run on infrastructure the institution controls."
+    },
+    {
+      "suffix": "anthropic.com",
+      "owner": "Anthropic",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "A model run on infrastructure the institution controls."
+    },
+    {
+      "suffix": "generativelanguage.googleapis.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "A model run on infrastructure the institution controls."
+    },
+    {
+      "suffix": "openai.azure.com",
+      "owner": "Microsoft",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "A model run on infrastructure the institution controls."
+    },
+    {
+      "suffix": "huggingface.co",
+      "owner": "Hugging Face",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "Self-hosted inference. The weights are often downloadable."
+    },
+    {
+      "suffix": "replicate.com",
+      "owner": "Replicate",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "Self-hosted inference."
+    },
+    {
+      "suffix": "groq.com",
+      "owner": "Groq",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "Self-hosted inference."
+    },
+    {
+      "suffix": "mistral.ai",
+      "owner": "Mistral",
+      "owner_country": "FR",
+      "category": "ai_api",
+      "alternative": "Self-hosted inference. Several of their models are open weight."
+    },
+    {
+      "suffix": "cohere.ai",
+      "owner": "Cohere",
+      "owner_country": "CA",
+      "category": "ai_api",
+      "alternative": "Self-hosted inference."
+    },
+    {
+      "suffix": "deepseek.com",
+      "owner": "DeepSeek",
+      "owner_country": "CN",
+      "category": "ai_api",
+      "alternative": "Self-hosted inference. Open weight models are available."
+    },
+    {
+      "suffix": "together.ai",
+      "owner": "Together",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "Self-hosted inference."
+    },
+    {
+      "suffix": "perplexity.ai",
+      "owner": "Perplexity",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "Self-hosted inference."
+    },
+    {
+      "suffix": "voiceflow.com",
+      "owner": "Voiceflow",
+      "owner_country": "CA",
+      "category": "ai_api",
+      "alternative": "Self-hosted chatbot, or none."
+    },
+    {
+      "suffix": "dialogflow.com",
+      "owner": "Google",
+      "owner_country": "US",
+      "category": "ai_api",
+      "alternative": "Self-hosted chatbot, or none."
+    },
+    {
+      "suffix": "paypal.com",
+      "owner": "PayPal",
+      "owner_country": "US",
+      "category": "payment",
+      "alternative": "A national payment rail."
+    },
+    {
+      "suffix": "stripe.com",
+      "owner": "Stripe",
+      "owner_country": "US",
+      "category": "payment",
+      "alternative": "A national payment rail."
+    },
+    {
+      "suffix": "chapa.co",
+      "owner": "Chapa",
+      "owner_country": "ET",
+      "category": "payment",
+      "alternative": "Already Ethiopian. No change needed on sovereignty grounds."
+    },
+    {
+      "suffix": "santimpay.com",
+      "owner": "SantimPay",
+      "owner_country": "ET",
+      "category": "payment",
+      "alternative": "Already Ethiopian."
+    },
+    {
+      "suffix": "telebirr.et",
+      "owner": "Ethio Telecom",
+      "owner_country": "ET",
+      "category": "payment",
+      "alternative": "Already Ethiopian."
+    },
+    {
+      "suffix": "ethernet.edu.et",
+      "owner": "EthERNet",
+      "owner_country": "ET",
+      "category": "cdn",
+      "alternative": "Already Ethiopian and public sector."
+    },
+    {
+      "suffix": "ethiotelecom.et",
+      "owner": "Ethio Telecom",
+      "owner_country": "ET",
+      "category": "other",
+      "alternative": "Already Ethiopian."
+    },
+    {
+      "match": "pixel.wp.com",
+      "owner": "Automattic",
+      "owner_country": "US",
+      "category": "analytics",
+      "alternative": "Turn off Jetpack stats, or use self-hosted Matomo."
+    },
+    {
+      "suffix": "wp.com",
+      "owner": "Automattic",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Serve images from the institution's own host instead of the Jetpack CDN."
+    },
+    {
+      "match": "cdn.tailwindcss.com",
+      "owner": "Tailwind Labs",
+      "owner_country": "US",
+      "category": "cdn",
+      "alternative": "Build Tailwind at deploy time and serve the CSS locally. Tailwind states the CDN build is not for production."
+    },
+    {
+      "match": "api.iconify.design",
+      "owner": "Iconify",
+      "owner_country": "GB",
+      "category": "cdn",
+      "alternative": "Bundle the icon set at build time. The API reports every icon a visitor loads."
+    },
+    {
+      "match": "placehold.co",
+      "owner": "Placehold",
+      "owner_country": "US",
+      "category": "other",
+      "alternative": "Remove. A placeholder image service in production means unfinished content, served from abroad."
+    },
+    {
+      "suffix": "demenasolutions.com",
+      "owner": "Demena Solutions",
+      "owner_country": "ET",
+      "category": "analytics",
+      "alternative": "Ethiopian-hosted, so not a sovereignty issue, but a development analytics endpoint does not belong in production.",
+      "verify": "owner country from AS24757 Ethio Telecom, 196.188.187.229"
+    }
+  ]
+}

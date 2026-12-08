@@ -92,3 +92,16 @@ within thirty days, count of single vendor surfaces.
   that does not answer from one network is not therefore offline.
 - Certificate transparency only lists hostnames that were issued logged certificates, so
   the surface list is a lower bound and never a complete inventory.
+- **Coverage gap from robots.txt.** Some surfaces disallow automated access and are
+  therefore never loaded. This includes student portals and whole institutional sites.
+  Those institutions are scored on fewer surfaces, or not at all, and every score carries
+  a `weight_coverage` figure saying how much of the formula was measurable. The project
+  honours robots.txt without exception: compliance is worth more than coverage, and the
+  size of the gap is published as a number rather than quietly closed. Where a blocked
+  surface matters, the route is to ask that institution's ICT directorate for permission,
+  which is the same relationship the publication policy already requires.
+- A score is not comparable across institutions with very different `weight_coverage`.
+  Read the components, not the ranking.
+- Unknown ownership counts as foreign in the dependency score, which is deliberately
+  conservative. Where a host's country can be measured it is, and the measurement is
+  recorded with its source.
