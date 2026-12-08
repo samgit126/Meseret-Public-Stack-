@@ -44,6 +44,6 @@ aggregate.
 
 ## Contact and removal
 
-[name], [email], Wollo University. If you are responsible for an institution listed here
+Samuel Temesgen Yimer, samuel.temesgen@wu.edu.et, Wollo University. If you are responsible for an institution listed here
 and you want its findings corrected, discussed or withheld, write to that address and it
 will be actioned.

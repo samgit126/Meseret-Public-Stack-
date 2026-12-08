@@ -1,6 +1,7 @@
 # Method
 
-`method_version: 0.1` (draft, not yet used for any published score)
+`method_version: 0.1`. The weights below are the ones `scanner/classify.py` computes and the
+dashboard publishes. They are versioned with the method and never changed without bumping it.
 
 Every record in the dataset carries the `method_version` it was computed under. The
 version is never changed silently.
@@ -72,15 +73,34 @@ these services were built.
 
 Two scores per institution, each published with its components.
 
-**External dependency**: [formula to be fixed before first publication]
-Components: share of blocking requests served from foreign hosts, distinct foreign
-owners, whether the origin is hosted outside Ethiopia, presence of a foreign `ai_api`
-dependency, count of third party hosts appearing on authenticated surfaces.
+Each component is normalised to 0..1, then weighted. A component that could not be
+measured is dropped and the remaining weights are renormalised, and every score is
+published with the `weight_coverage` that survived. **Scores are not comparable across
+institutions with very different coverage.**
 
-**Continuity risk**: [formula to be fixed before first publication]
-Components: count of components with no upstream release in over five years, maximum
-years since upstream release, platform version past end of life, TLS expired or expiring
-within thirty days, count of single vendor surfaces.
+**External dependency**
+
+| Component | Weight | Normalisation |
+|---|---|---|
+| foreign blocking share | 0.30 | foreign blocking requests / all blocking requests |
+| distinct foreign owners | 0.20 | n / 8, capped at 1 |
+| origin outside home country | 0.20 | share of surfaces whose origin country is not ET |
+| third party on authenticated surface | 0.20 | distinct hosts / 5, capped at 1 |
+| ai_api present | 0.10 | 1 if any, else 0 |
+
+**Continuity risk**
+
+| Component | Weight | Normalisation |
+|---|---|---|
+| certificate issued, host no longer resolves | 0.25 | n / 3, capped at 1 |
+| TLS invalid or expiring within 30 days | 0.20 | share of reachable TLS surfaces |
+| unmaintained components | 0.20 | n / 5, capped at 1, where unmaintained means no upstream release in over 5 years |
+| broken references | 0.20 | n / 3, capped at 1 |
+| max years since upstream release | 0.15 | y / 10, capped at 1 |
+
+Library release dates come from the npm registry and are cached in
+`data/library_upstream.json`, so the age of a component is measured against real release
+history rather than asserted.
 
 ## 5. Limitations, stated plainly
 

@@ -75,4 +75,4 @@ own argument.
 
 ## Contact
 
-[name], Wollo University. [email]
+Samuel Temesgen Yimer, Wollo University. samuel.temesgen@wu.edu.et

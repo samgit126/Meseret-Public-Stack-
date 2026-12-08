@@ -4695,7 +4695,8 @@
     "region": "Amhara",
     "domains": [
       "wu.edu.et",
-      "wuhrm.edu.et"
+      "wuhrm.edu.et",
+      "wustaff.edu.et"
     ],
     "surfaces": [
       {
@@ -4844,6 +4845,34 @@
         "verified_from": [],
         "publish": true,
         "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside | human resource system, identified by the site owner"
+      },
+      {
+        "url": "https://wustaff.edu.et/",
+        "host": "wustaff.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "current Wollo University public website, confirmed by the ICT Directorate 2026-12-08"
+      },
+      {
+        "url": "https://www.wustaff.edu.et/",
+        "host": "www.wustaff.edu.et",
+        "kind": "public_site",
+        "http_status": null,
+        "scheme": null,
+        "server": "",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": false,
+        "verified_from": [],
+        "publish": true,
+        "note": "current Wollo University public website, confirmed by the ICT Directorate 2026-12-08"
       }
     ],
     "domain_verified": null,
