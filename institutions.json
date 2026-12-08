@@ -475,13 +475,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://webdisk.aku.edu.et/",
@@ -489,13 +490,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://webmail.aku.edu.et/",
@@ -801,10 +803,10 @@
         "url": "https://cpanel.arsiun.edu.et/",
         "host": "cpanel.arsiun.edu.et",
         "kind": "infrastructure_control",
-        "http_status": 200,
-        "scheme": "https",
-        "server": "LiteSpeed",
-        "title": "cPanel Login",
+        "http_status": null,
+        "scheme": null,
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": true,
         "subdomain": "cpanel",
@@ -813,7 +815,9 @@
         "publish": false,
         "verified_from": [
           "sandbox/outside-ET"
-        ]
+        ],
+        "observed_state_withheld": true,
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file."
       },
       {
         "url": "https://webdisk.arsiun.edu.et/",
@@ -1323,10 +1327,10 @@
         "url": "https://cpanel.dtu.edu.et/",
         "host": "cpanel.dtu.edu.et",
         "kind": "infrastructure_control",
-        "http_status": 200,
-        "scheme": "https",
-        "server": "LiteSpeed",
-        "title": "cPanel Login",
+        "http_status": null,
+        "scheme": null,
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": true,
         "subdomain": "cpanel",
@@ -1335,7 +1339,9 @@
         "publish": false,
         "verified_from": [
           "sandbox/outside-ET"
-        ]
+        ],
+        "observed_state_withheld": true,
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file."
       },
       {
         "url": "https://hrm.dtu.edu.et/",
@@ -1798,10 +1804,10 @@
         "url": "https://cpanel.gmu.edu.et/",
         "host": "cpanel.gmu.edu.et",
         "kind": "infrastructure_control",
-        "http_status": 200,
-        "scheme": "https",
-        "server": "LiteSpeed",
-        "title": "cPanel Login",
+        "http_status": null,
+        "scheme": null,
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": true,
         "subdomain": "cpanel",
@@ -1810,7 +1816,9 @@
         "publish": false,
         "verified_from": [
           "sandbox/outside-ET"
-        ]
+        ],
+        "observed_state_withheld": true,
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file."
       },
       {
         "url": "https://mail.gmu.edu.et/",
@@ -2095,10 +2103,10 @@
         "url": "https://cpanel.inu.edu.et/",
         "host": "cpanel.inu.edu.et",
         "kind": "infrastructure_control",
-        "http_status": 200,
-        "scheme": "https",
-        "server": "LiteSpeed",
-        "title": "cPanel Login",
+        "http_status": null,
+        "scheme": null,
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": true,
         "subdomain": "cpanel",
@@ -2107,7 +2115,9 @@
         "publish": false,
         "verified_from": [
           "sandbox/outside-ET"
-        ]
+        ],
+        "observed_state_withheld": true,
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file."
       },
       {
         "url": "https://webdisk.inu.edu.et/",
@@ -2276,10 +2286,10 @@
         "url": "https://cpanel.jju.edu.et/",
         "host": "cpanel.jju.edu.et",
         "kind": "infrastructure_control",
-        "http_status": 200,
-        "scheme": "https",
-        "server": "LiteSpeed",
-        "title": "cPanel Login",
+        "http_status": null,
+        "scheme": null,
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": true,
         "subdomain": "cpanel",
@@ -2288,7 +2298,9 @@
         "publish": false,
         "verified_from": [
           "sandbox/outside-ET"
-        ]
+        ],
+        "observed_state_withheld": true,
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file."
       },
       {
         "url": "https://mail.jju.edu.et/",
@@ -2698,10 +2710,10 @@
         "url": "https://cpanel.kdu.edu.et/",
         "host": "cpanel.kdu.edu.et",
         "kind": "infrastructure_control",
-        "http_status": 200,
-        "scheme": "https",
-        "server": "LiteSpeed",
-        "title": "cPanel Login",
+        "http_status": null,
+        "scheme": null,
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": true,
         "subdomain": "cpanel",
@@ -2710,7 +2722,9 @@
         "publish": false,
         "verified_from": [
           "sandbox/outside-ET"
-        ]
+        ],
+        "observed_state_withheld": true,
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file."
       },
       {
         "url": "https://mail.kdu.edu.et/",
@@ -3100,10 +3114,10 @@
         "url": "https://cpanel.meu.edu.et/",
         "host": "cpanel.meu.edu.et",
         "kind": "infrastructure_control",
-        "http_status": 200,
-        "scheme": "https",
-        "server": "LiteSpeed",
-        "title": "cPanel Login",
+        "http_status": null,
+        "scheme": null,
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": true,
         "subdomain": "cpanel",
@@ -3112,7 +3126,9 @@
         "publish": false,
         "verified_from": [
           "sandbox/outside-ET"
-        ]
+        ],
+        "observed_state_withheld": true,
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file."
       },
       {
         "url": "https://gdas.meu.edu.et/",
@@ -3530,13 +3546,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://mail.meustudent.edu.et/",
@@ -3572,13 +3589,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://webmail.meustudent.edu.et/",
@@ -3677,13 +3695,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://mail.mtu.edu.et/",
@@ -3733,13 +3752,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://webmail.mtu.edu.et/",
@@ -3826,13 +3846,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://mail.obu.edu.et/",
@@ -3868,13 +3889,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://webmail.obu.edu.et/",
@@ -4151,10 +4173,10 @@
         "url": "https://cpanel.su.edu.et/",
         "host": "cpanel.su.edu.et",
         "kind": "infrastructure_control",
-        "http_status": 200,
-        "scheme": "https",
-        "server": "LiteSpeed",
-        "title": "cPanel Login",
+        "http_status": null,
+        "scheme": null,
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": true,
         "subdomain": "cpanel",
@@ -4163,7 +4185,9 @@
         "publish": false,
         "verified_from": [
           "sandbox/outside-ET"
-        ]
+        ],
+        "observed_state_withheld": true,
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file."
       },
       {
         "url": "https://webdisk.su.edu.et/",
@@ -4555,13 +4579,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://mail.wku.edu.et/",
@@ -4583,13 +4608,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://webmail.wku.edu.et/",
@@ -4740,13 +4766,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://ir.wu.edu.et/",
@@ -4782,13 +4809,14 @@
         "kind": "infrastructure_control",
         "http_status": null,
         "scheme": null,
-        "server": "",
-        "title": "",
+        "server": null,
+        "title": null,
         "discovered_via": "certificate_transparency",
         "verified": false,
         "verified_from": [],
         "publish": false,
-        "note": "not reachable from outside Ethiopia on 2026-12-08; retry from inside"
+        "note": "hosting control panel. Listed so the exclusion is reproducible, but its observed state is withheld: that is a security finding and goes to the institution privately, never into a published file.",
+        "observed_state_withheld": true
       },
       {
         "url": "https://webmail.wu.edu.et/",
