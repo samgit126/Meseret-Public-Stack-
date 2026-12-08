@@ -1,0 +1,94 @@
+# Method
+
+`method_version: 0.1` (draft, not yet used for any published score)
+
+Every record in the dataset carries the `method_version` it was computed under. The
+version is never changed silently.
+
+## 1. Registry
+
+`institutions.json`. One entry per institution: `id`, `name`, `type`, `city`, `region`,
+`domains`, `surfaces`.
+
+Each surface carries a `kind`, which is the most load bearing field in the dataset:
+
+`public_site`, `student_portal`, `staff_portal`, `elearning`, `library`, `email_login`,
+`payment`, `journal`, `research`, `scheduling`, `other`.
+
+The reason for the distinction: a foreign analytics script on a marketing page is untidy.
+The same script on a student portal, where a student has no choice but to authenticate,
+is the finding.
+
+Surfaces are discovered two ways and the source is recorded per surface in
+`discovered_via`:
+
+- `certificate_transparency`: public certificate transparency logs for `.edu.et` and
+  `.gov.et`, which list hostnames that have been issued certificates.
+- `convention`: the apex domain and `www`.
+
+Every discovered surface is then verified by request. Unverified hostnames do not enter
+the dataset.
+
+## 2. Capture
+
+Each surface is loaded in a headless browser, once, with no link following and no form
+submission. Recorded per request: host, registrable domain, resource type, method,
+whether the request was made before the load event, and whether it blocks rendering.
+
+`blocking` is a **declared heuristic**, not a browser measurement: a request is counted
+as blocking when its resource type is `document`, `stylesheet`, `script` or `font`, on
+the grounds that the page cannot render as its authors intended without it. Request
+initiator chains are not recorded, because the capture cannot establish them reliably,
+and nothing in the dataset claims them. Recorded per surface: HTTP status, final
+URL after redirects, response headers, TLS issuer and expiry and chain validity, origin
+network and country, and platform and version where the page discloses them.
+
+TLS is attempted on port 443 of the surface host even when the surface itself is served
+over http, so that "serves http and has no TLS at all" and "serves http while 443
+answers" remain distinguishable.
+
+Origin network, ASN and country come from Team Cymru's DNS based lookup, so the scanner
+needs no API key and makes no HTTP call to a third party to classify a third party.
+
+Every record carries the `vantage` it was captured from. Reachability is a property of a
+pair, the service and the network it was reached from, and is never recorded as a
+property of the service alone.
+
+Captures are appended, never overwritten, so the dataset is a time series.
+
+## 3. Classification
+
+A hand curated table maps each third party host to an owner, an owner country and a
+category. The table lives in this repository and corrections are welcome.
+
+Categories: `fonts`, `cdn`, `analytics`, `ads`, `social_embed`, `chat_widget`,
+`ai_api`, `captcha`, `payment`, `map`, `video`, `tag_manager`, `other`.
+
+`ai_api` covers model providers, inference hosts and AI chat widget vendors, and is
+tracked separately because it is a dependency layer that did not exist when most of
+these services were built.
+
+## 4. Scores
+
+Two scores per institution, each published with its components.
+
+**External dependency**: [formula to be fixed before first publication]
+Components: share of blocking requests served from foreign hosts, distinct foreign
+owners, whether the origin is hosted outside Ethiopia, presence of a foreign `ai_api`
+dependency, count of third party hosts appearing on authenticated surfaces.
+
+**Continuity risk**: [formula to be fixed before first publication]
+Components: count of components with no upstream release in over five years, maximum
+years since upstream release, platform version past end of life, TLS expired or expiring
+within thirty days, count of single vendor surfaces.
+
+## 5. Limitations, stated plainly
+
+- Years since upstream release is a **proxy** for maintainer fragility. Maintainer counts
+  are not measured and are not claimed.
+- Version detection depends on what a page discloses. A page that discloses nothing is
+  recorded as unknown, not as current.
+- Reachability is measured from a named vantage point and recorded with it. A service
+  that does not answer from one network is not therefore offline.
+- Certificate transparency only lists hostnames that were issued logged certificates, so
+  the surface list is a lower bound and never a complete inventory.

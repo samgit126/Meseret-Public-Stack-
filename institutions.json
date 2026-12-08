@@ -1,0 +1,3001 @@
+[
+  {
+    "id": "adama-science-and-technology-university",
+    "name": "Adama Science and Technology University",
+    "type": "public-university",
+    "city": "Adama",
+    "region": "Oromia",
+    "domains": [
+      "astu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.astu.edu.et/",
+        "host": "www.astu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.52 (Ubuntu)",
+        "title": "Adama Science and Technology University - Adama Science and Technology Universit",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "astu.edu.et": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "addis-ababa-science-and-technology-university",
+    "name": "Addis Ababa Science and Technology University",
+    "type": "public-university",
+    "city": "Addis Ababa",
+    "region": "Addis Ababa",
+    "domains": [
+      "aastu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.aastu.edu.et/",
+        "host": "www.aastu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.41 (Ubuntu)",
+        "title": "AASTU Official University Website",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "aastu.edu.et": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "addis-ababa-university",
+    "name": "Addis Ababa University",
+    "type": "public-university",
+    "city": "Addis Ababa",
+    "region": "Addis Ababa",
+    "domains": [
+      "aau.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://aau.edu.et/",
+        "host": "aau.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "AAU | Addis Ababa University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.aau.edu.et/",
+        "host": "www.aau.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "AAU | Addis Ababa University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://eensat.aau.edu.et/",
+        "host": "eensat.aau.edu.et",
+        "kind": "other",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Microsoft-IIS/10.0",
+        "title": "EENSAT Project @ AAU",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "eensat",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://elearning.aau.edu.et/",
+        "host": "elearning.aau.edu.et",
+        "kind": "elearning",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.25 (Debian)",
+        "title": "AAUeLearning",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "elearning",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://humanrights.aau.edu.et/",
+        "host": "humanrights.aau.edu.et",
+        "kind": "other",
+        "http_status": 400,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "humanrights",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://jobs.aau.edu.et/",
+        "host": "jobs.aau.edu.et",
+        "kind": "careers",
+        "http_status": 400,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "jobs",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://portal.aau.edu.et/",
+        "host": "portal.aau.edu.et",
+        "kind": "student_portal",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Microsoft-IIS/10.0",
+        "title": "AAU | Addis Ababa University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "portal",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "aau.edu.et": {
+        "8.8.8.8": [
+          "213.55.95.15"
+        ],
+        "1.1.1.1": [
+          "213.55.95.15"
+        ]
+      }
+    }
+  },
+  {
+    "id": "adigrat-university",
+    "name": "Adigrat University",
+    "type": "public-university",
+    "city": "Adigrat",
+    "region": "Tigray",
+    "domains": [
+      "adu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://adu.edu.et/",
+        "host": "adu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.52 (Ubuntu)",
+        "title": "ዓዲግራት ዩኒቨርሲቲ",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.adu.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "adu.edu.et": {
+        "8.8.8.8": [
+          "197.156.104.142"
+        ],
+        "1.1.1.1": [
+          "197.156.104.142"
+        ]
+      }
+    }
+  },
+  {
+    "id": "aksum-university",
+    "name": "Aksum University",
+    "type": "public-university",
+    "city": "Aksum",
+    "region": "Tigray",
+    "domains": [
+      "aku.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://aku.edu.et/",
+        "host": "aku.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "አክሱም ዩኒቨርሲቲ AksumUniversity",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.aku.edu.et"
+        ]
+      },
+      {
+        "url": "https://mail.aku.edu.et/",
+        "host": "mail.aku.edu.et",
+        "kind": "email_login",
+        "http_status": 403,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "aku.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.150"
+        ],
+        "1.1.1.1": [
+          "213.55.96.150"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ambo-university",
+    "name": "Ambo University",
+    "type": "public-university",
+    "city": "Ambo",
+    "region": "Oromia",
+    "domains": [
+      "ambou.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://ambou.edu.et/",
+        "host": "ambou.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.52 (Ubuntu)",
+        "title": "Ambo University AU Official Website",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.ambou.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "ambou.edu.et": {
+        "8.8.8.8": [
+          "197.156.83.83"
+        ],
+        "1.1.1.1": [
+          "197.156.83.83"
+        ]
+      }
+    }
+  },
+  {
+    "id": "arba-minch-university",
+    "name": "Arba Minch University",
+    "type": "public-university",
+    "city": "Arba Minch",
+    "region": "South Ethiopia",
+    "domains": [
+      "amu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://amu.edu.et/en/",
+        "host": "amu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache",
+        "title": "Arba Minch University - Arba Minch University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.amu.edu.et/en/",
+        "host": "www.amu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "http",
+        "server": "Apache",
+        "title": "Arba Minch University - Arba Minch University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://elearning.amu.edu.et/",
+        "host": "elearning.amu.edu.et",
+        "kind": "elearning",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache",
+        "title": "Arba Minch University E-Learning Portal",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "elearning",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://smis.amu.edu.et/users/login",
+        "host": "smis.amu.edu.et",
+        "kind": "student_portal",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache",
+        "title": "Login - Arba Minch University Student Management Information System",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "smis",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://journals.amu.edu.et/",
+        "host": "survey.amu.edu.et",
+        "kind": "journal",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache",
+        "title": "AMU Journal System",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "survey",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "amu.edu.et": {
+        "8.8.8.8": [
+          "197.156.124.6"
+        ],
+        "1.1.1.1": [
+          "197.156.124.6"
+        ]
+      }
+    }
+  },
+  {
+    "id": "arsi-university",
+    "name": "Arsi University",
+    "type": "public-university",
+    "city": "Asella",
+    "region": "Oromia",
+    "domains": [
+      "arsiun.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://arsiun.edu.et/",
+        "host": "arsiun.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Arsi University Arsi University Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.arsiun.edu.et",
+          "mail.arsiun.edu.et"
+        ]
+      },
+      {
+        "url": "https://cpanel.arsiun.edu.et/",
+        "host": "cpanel.arsiun.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "cPanel Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "cpanel",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": false
+      },
+      {
+        "url": "https://webdisk.arsiun.edu.et/",
+        "host": "webdisk.arsiun.edu.et",
+        "kind": "other",
+        "http_status": 401,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebdisk",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webmail.arsiun.edu.et/",
+        "host": "webmail.arsiun.edu.et",
+        "kind": "other",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Webmail Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebmail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "arsiun.edu.et": {
+        "8.8.8.8": [
+          "198.49.67.162"
+        ],
+        "1.1.1.1": [
+          "198.49.67.162"
+        ]
+      }
+    }
+  },
+  {
+    "id": "assosa-university",
+    "name": "Assosa University",
+    "type": "public-university",
+    "city": "Assosa",
+    "region": "Benishangul-Gumuz",
+    "domains": [
+      "asu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://asu.edu.et/",
+        "host": "asu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Assosa University Idole of Excellence !!!",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.asu.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "asu.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.150"
+        ],
+        "1.1.1.1": [
+          "213.55.96.150"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bahir-dar-university",
+    "name": "Bahir Dar University",
+    "type": "public-university",
+    "city": "Bahir Dar",
+    "region": "Amhara",
+    "domains": [
+      "bdu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://bdu.edu.et/",
+        "host": "bdu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.58 (Ubuntu)",
+        "title": "Home | Bahir Dar University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.bdu.edu.et/",
+        "host": "www.bdu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.58 (Ubuntu)",
+        "title": "Home | Bahir Dar University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "bdu.edu.et": {
+        "8.8.8.8": [
+          "197.156.97.85"
+        ],
+        "1.1.1.1": [
+          "197.156.97.85"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bonga-university",
+    "name": "Bonga University",
+    "type": "public-university",
+    "city": "Bonga",
+    "region": "South West Ethiopia",
+    "domains": [
+      "bongau.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://bongau.edu.et/",
+        "host": "bongau.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Bonga University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.bongau.edu.et/",
+        "host": "www.bongau.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Bonga University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "bongau.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.154"
+        ],
+        "1.1.1.1": [
+          "213.55.96.154"
+        ]
+      }
+    }
+  },
+  {
+    "id": "borena-university",
+    "name": "Borena University",
+    "type": "public-university",
+    "city": "Yabello",
+    "region": "Oromia",
+    "domains": [],
+    "surfaces": [],
+    "note": "official domain not found in certificate transparency logs for .edu.et; verify from Ethiopia",
+    "dns": {}
+  },
+  {
+    "id": "bule-hora-university",
+    "name": "Bule Hora University",
+    "type": "public-university",
+    "city": "Bule Hora",
+    "region": "Oromia",
+    "domains": [
+      "bulehorauniversity.com"
+    ],
+    "surfaces": [],
+    "domain_verified": null,
+    "dns": {
+      "bulehorauniversity.com": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "debark-university",
+    "name": "Debark University",
+    "type": "public-university",
+    "city": "Debark",
+    "region": "Amhara",
+    "domains": [],
+    "surfaces": [],
+    "note": "official domain not found in certificate transparency logs for .edu.et; verify from Ethiopia",
+    "dns": {}
+  },
+  {
+    "id": "debre-berhan-university",
+    "name": "Debre Berhan University",
+    "type": "public-university",
+    "city": "Debre Berhan",
+    "region": "Amhara",
+    "domains": [
+      "dbu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.dbu.edu.et/",
+        "host": "dbu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Debre Berhan University Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.dbu.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "dbu.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.150"
+        ],
+        "1.1.1.1": [
+          "213.55.96.150"
+        ]
+      }
+    }
+  },
+  {
+    "id": "debre-markos-university",
+    "name": "Debre Markos University",
+    "type": "public-university",
+    "city": "Debre Markos",
+    "region": "Amhara",
+    "domains": [
+      "dmu.edu.et"
+    ],
+    "surfaces": [],
+    "domain_verified": null,
+    "dns": {
+      "dmu.edu.et": {
+        "8.8.8.8": [
+          "213.55.90.6"
+        ],
+        "1.1.1.1": [
+          "213.55.90.6"
+        ]
+      }
+    }
+  },
+  {
+    "id": "debre-tabor-university",
+    "name": "Debre Tabor University",
+    "type": "public-university",
+    "city": "Debre Tabor",
+    "region": "Amhara",
+    "domains": [
+      "dtu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://dtu.edu.et/",
+        "host": "dtu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Debre Tabor University Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.dtu.edu.et"
+        ]
+      },
+      {
+        "url": "https://cpanel.dtu.edu.et/",
+        "host": "cpanel.dtu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "cPanel Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "cpanel",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": false
+      },
+      {
+        "url": "https://hrm.dtu.edu.et/",
+        "host": "hrm.dtu.edu.et",
+        "kind": "staff_portal",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "title": "SSPR Portal",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "hrm",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://m.dtu.edu.et/",
+        "host": "m.dtu.edu.et",
+        "kind": "email_login",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "title": "SSPR Portal",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "m",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://mail.dtu.edu.et/",
+        "host": "mail.dtu.edu.et",
+        "kind": "email_login",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webdisk.dtu.edu.et/",
+        "host": "webdisk.dtu.edu.et",
+        "kind": "other",
+        "http_status": 401,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebdisk",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "dtu.edu.et": {
+        "8.8.8.8": [
+          "162.221.189.194"
+        ],
+        "1.1.1.1": [
+          "162.221.189.194"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dembi-dolo-university",
+    "name": "Dembi Dolo University",
+    "type": "public-university",
+    "city": "Dembi Dolo",
+    "region": "Oromia",
+    "domains": [
+      "dadu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://dadu.edu.et/",
+        "host": "dadu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "title": "DaDU-Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.dadu.edu.et/",
+        "host": "www.dadu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "title": "DaDU-Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "dadu.edu.et": {
+        "8.8.8.8": [
+          "196.190.251.30"
+        ],
+        "1.1.1.1": [
+          "196.190.251.30"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dilla-university",
+    "name": "Dilla University",
+    "type": "public-university",
+    "city": "Dilla",
+    "region": "Sidama",
+    "domains": [
+      "du.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.du.edu.et/",
+        "host": "du.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Dilla University University Of Green Land",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.du.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "du.edu.et": {
+        "8.8.8.8": [
+          "213.55.81.195"
+        ],
+        "1.1.1.1": [
+          "213.55.81.195"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dire-dawa-university",
+    "name": "Dire Dawa University",
+    "type": "public-university",
+    "city": "Dire Dawa",
+    "region": "Dire Dawa",
+    "domains": [
+      "ddu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.ddu.edu.et/",
+        "host": "www.ddu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.58 (Win64) OpenSSL/3.1.3 PHP/8.2.35",
+        "title": "Home - DDU l Dire Dawa University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "ddu.edu.et": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "ethiopian-civil-service-university",
+    "name": "Ethiopian Civil Service University",
+    "type": "public-university",
+    "city": "Addis Ababa",
+    "region": "Addis Ababa",
+    "domains": [
+      "ecsc.edu.et"
+    ],
+    "surfaces": [],
+    "domain_verified": null,
+    "dns": {
+      "ecsc.edu.et": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "ethiopian-defence-university",
+    "name": "Ethiopian Defence University",
+    "type": "public-university",
+    "city": "Bishoftu",
+    "region": "Oromia",
+    "domains": [],
+    "surfaces": [],
+    "note": "official domain not found in certificate transparency logs for .edu.et; verify from Ethiopia",
+    "dns": {}
+  },
+  {
+    "id": "ethiopian-police-university",
+    "name": "Ethiopian Police University",
+    "type": "public-university",
+    "city": "Sendafa",
+    "region": "Oromia",
+    "domains": [
+      "epu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://epu.edu.et/",
+        "host": "epu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Home - Ethiopian Police University|",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.epu.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "epu.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.153"
+        ],
+        "1.1.1.1": [
+          "213.55.96.153"
+        ]
+      }
+    }
+  },
+  {
+    "id": "gambella-university",
+    "name": "Gambella University",
+    "type": "public-university",
+    "city": "Gambella",
+    "region": "Gambella",
+    "domains": [
+      "gmu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://gmu.edu.et/",
+        "host": "gmu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Gambella University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.gmu.edu.et/",
+        "host": "www.gmu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Gambella University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://cpanel.gmu.edu.et/",
+        "host": "cpanel.gmu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "cPanel Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "cpanel",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": false
+      },
+      {
+        "url": "https://mail.gmu.edu.et/",
+        "host": "mail.gmu.edu.et",
+        "kind": "email_login",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Gambella University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webdisk.gmu.edu.et/",
+        "host": "webdisk.gmu.edu.et",
+        "kind": "other",
+        "http_status": 401,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebdisk",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webmail.gmu.edu.et/",
+        "host": "webmail.gmu.edu.et",
+        "kind": "other",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Webmail Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebmail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "gmu.edu.et": {
+        "8.8.8.8": [
+          "91.204.209.19"
+        ],
+        "1.1.1.1": [
+          "91.204.209.19"
+        ]
+      }
+    }
+  },
+  {
+    "id": "haramaya-university",
+    "name": "Haramaya University",
+    "type": "public-university",
+    "city": "Haramaya",
+    "region": "Oromia",
+    "domains": [
+      "haramaya.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.haramaya.edu.et/",
+        "host": "www.haramaya.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "title": "",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "haramaya.edu.et": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "hawassa-university",
+    "name": "Hawassa University",
+    "type": "public-university",
+    "city": "Hawassa",
+    "region": "Sidama",
+    "domains": [
+      "hu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://hu.edu.et/",
+        "host": "hu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "",
+        "title": "Home | Hawassa University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.hu.edu.et/",
+        "host": "www.hu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "",
+        "title": "Home | Hawassa University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "http://mail.hu.edu.et/",
+        "host": "mail.hu.edu.et",
+        "kind": "email_login",
+        "http_status": 200,
+        "scheme": "http",
+        "server": "GSE",
+        "title": "Sign in - Google Accounts",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": "google",
+        "publish": true,
+        "redirects_offsite_to": "https://www.google.com/a/hu.edu.et/ServiceLogin?service=mail&passive=true&continue=https://mail.google.com/mail/&ss=1&ltmpl=default&ltmplcache=2&emr=1&osid=1",
+        "offsite_provider_host": "www.google.com"
+      },
+      {
+        "url": "https://research.hu.edu.et/",
+        "host": "research.hu.edu.et",
+        "kind": "research",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "",
+        "title": "Home | Research",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "research",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://sis.hu.edu.et/",
+        "host": "sis.hu.edu.et",
+        "kind": "student_portal",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Ethio App Security.",
+        "title": "Log in - HU Online Portal",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "sis",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "hu.edu.et": {
+        "8.8.8.8": [
+          "196.189.51.21"
+        ],
+        "1.1.1.1": [
+          "196.189.51.21"
+        ]
+      }
+    }
+  },
+  {
+    "id": "injibara-university",
+    "name": "Injibara University",
+    "type": "public-university",
+    "city": "Injibara",
+    "region": "Amhara",
+    "domains": [
+      "inu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.inu.edu.et/",
+        "host": "inu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Home- Injibara University Offical Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.inu.edu.et",
+          "mail.inu.edu.et"
+        ]
+      },
+      {
+        "url": "https://cpanel.inu.edu.et/",
+        "host": "cpanel.inu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "cPanel Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "cpanel",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": false
+      },
+      {
+        "url": "https://webdisk.inu.edu.et/",
+        "host": "webdisk.inu.edu.et",
+        "kind": "other",
+        "http_status": 401,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebdisk",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webmail.inu.edu.et/",
+        "host": "webmail.inu.edu.et",
+        "kind": "other",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Webmail Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebmail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "inu.edu.et": {
+        "8.8.8.8": [
+          "162.221.189.194"
+        ],
+        "1.1.1.1": [
+          "162.221.189.194"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jigjiga-university",
+    "name": "Jigjiga University",
+    "type": "public-university",
+    "city": "Jigjiga",
+    "region": "Somali",
+    "domains": [
+      "jju.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://jju.edu.et/",
+        "host": "jju.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "JJU Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.jju.edu.et/",
+        "host": "www.jju.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "JJU Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://careercenter.jju.edu.et/",
+        "host": "careercenter.jju.edu.et",
+        "kind": "careers",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "careercenter",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://ccapp.jju.edu.et/",
+        "host": "ccapp.jju.edu.et",
+        "kind": "careers",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ccapp",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://conference.jju.edu.et/",
+        "host": "conference.jju.edu.et",
+        "kind": "conference",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "conference",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://cpanel.jju.edu.et/",
+        "host": "cpanel.jju.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "cPanel Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "cpanel",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": false
+      },
+      {
+        "url": "https://mail.jju.edu.et/",
+        "host": "mail.jju.edu.et",
+        "kind": "email_login",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "JJU Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://trackict.jju.edu.et/",
+        "host": "trackict.jju.edu.et",
+        "kind": "other",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "trackict",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webdisk.jju.edu.et/",
+        "host": "webdisk.jju.edu.et",
+        "kind": "other",
+        "http_status": 401,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebdisk",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webmail.jju.edu.et/",
+        "host": "webmail.jju.edu.et",
+        "kind": "other",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Webmail Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebmail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.careercenter.jju.edu.et/",
+        "host": "www.careercenter.jju.edu.et",
+        "kind": "careers",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "careercenter",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.ccapp.jju.edu.et/",
+        "host": "www.ccapp.jju.edu.et",
+        "kind": "careers",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ccapp",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.conference.jju.edu.et/",
+        "host": "www.conference.jju.edu.et",
+        "kind": "conference",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "conference",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.trackict.jju.edu.et/",
+        "host": "www.trackict.jju.edu.et",
+        "kind": "other",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "trackict",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "jju.edu.et": {
+        "8.8.8.8": [
+          "162.221.189.194"
+        ],
+        "1.1.1.1": [
+          "162.221.189.194"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jimma-university",
+    "name": "Jimma University",
+    "type": "public-university",
+    "city": "Jimma",
+    "region": "Oromia",
+    "domains": [
+      "ju.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://ju.edu.et/",
+        "host": "ju.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.56 (Debian)",
+        "title": "Home JU Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.ju.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "ju.edu.et": {
+        "8.8.8.8": [
+          "213.55.92.84"
+        ],
+        "1.1.1.1": [
+          "213.55.92.84"
+        ]
+      }
+    }
+  },
+  {
+    "id": "jinka-university",
+    "name": "Jinka University",
+    "type": "public-university",
+    "city": "Jinka",
+    "region": "South Ethiopia",
+    "domains": [
+      "jku.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://jku.edu.et/",
+        "host": "jku.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "jinka university",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.jku.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "jku.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.154"
+        ],
+        "1.1.1.1": [
+          "213.55.96.154"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kebri-dehar-university",
+    "name": "Kebri Dehar University",
+    "type": "public-university",
+    "city": "Kebri Dehar",
+    "region": "Somali",
+    "domains": [
+      "uok.edu.et",
+      "kdu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://uok.edu.et/",
+        "host": "uok.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.28.3 (Ubuntu)",
+        "title": "University of Kabridahar",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "kdu.edu.et",
+          "www.kdu.edu.et"
+        ]
+      },
+      {
+        "url": "https://cpanel.kdu.edu.et/",
+        "host": "cpanel.kdu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "cPanel Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "cpanel",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": false
+      },
+      {
+        "url": "https://mail.kdu.edu.et/",
+        "host": "mail.kdu.edu.et",
+        "kind": "email_login",
+        "http_status": 403,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webdisk.kdu.edu.et/",
+        "host": "webdisk.kdu.edu.et",
+        "kind": "other",
+        "http_status": 401,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebdisk",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webmail.kdu.edu.et/",
+        "host": "webmail.kdu.edu.et",
+        "kind": "other",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Webmail Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebmail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "kdu.edu.et": {
+        "8.8.8.8": [
+          "198.49.67.162"
+        ],
+        "1.1.1.1": [
+          "198.49.67.162"
+        ]
+      }
+    }
+  },
+  {
+    "id": "kotebe-university-of-education",
+    "name": "Kotebe University of Education",
+    "type": "public-university",
+    "city": "Addis Ababa",
+    "region": "Addis Ababa",
+    "domains": [
+      "kue.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.kue.edu.et/",
+        "host": "kue.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache/2.4.41 (Ubuntu)",
+        "title": "Kotebe University of Education Strive for Quality",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.kue.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "kue.edu.et": {
+        "8.8.8.8": [
+          "197.156.85.252"
+        ],
+        "1.1.1.1": [
+          "197.156.85.252"
+        ]
+      }
+    }
+  },
+  {
+    "id": "madda-walabu-university",
+    "name": "Madda Walabu University",
+    "type": "public-university",
+    "city": "Robe",
+    "region": "Oromia",
+    "domains": [
+      "mwu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://mwu.edu.et/",
+        "host": "mwu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "title": "Madda Walabu University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.mwu.edu.et/",
+        "host": "www.mwu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "title": "Madda Walabu University",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://estudent.mwu.edu.et/auth/login",
+        "host": "estudent.mwu.edu.et",
+        "kind": "student_portal",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu) + Phusion Passenger(R) 6.2.2",
+        "title": "eStudent sign in | Madda Walabu University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "estudent",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "mwu.edu.et": {
+        "8.8.8.8": [
+          "31.97.115.127"
+        ],
+        "1.1.1.1": [
+          "31.97.115.127"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mekdela-amba-university",
+    "name": "Mekdela Amba University",
+    "type": "public-university",
+    "city": "Tenta",
+    "region": "Amhara",
+    "domains": [
+      "mkau.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://mkau.edu.et/",
+        "host": "mkau.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Mekdela Amba University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.mkau.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "mkau.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.150"
+        ],
+        "1.1.1.1": [
+          "213.55.96.150"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mekelle-university",
+    "name": "Mekelle University",
+    "type": "public-university",
+    "city": "Mekelle",
+    "region": "Tigray",
+    "domains": [
+      "mu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://mu.edu.et/",
+        "host": "mu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Welcome to Mekelle University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.mu.edu.et/",
+        "host": "www.mu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Welcome to Mekelle University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "mu.edu.et": {
+        "8.8.8.8": [
+          "67.23.252.122"
+        ],
+        "1.1.1.1": [
+          "67.23.252.122"
+        ]
+      }
+    }
+  },
+  {
+    "id": "mettu-university",
+    "name": "Mettu University",
+    "type": "public-university",
+    "city": "Mettu",
+    "region": "Oromia",
+    "domains": [
+      "meu.edu.et",
+      "meustudent.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://meu.edu.et/",
+        "host": "meu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Mattu University | መቱ ዩኒቨርሲቲ | Yuunivarsiitii Mattuu - We are dedicated to serve",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.meu.edu.et/",
+        "host": "www.meu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Mattu University | መቱ ዩኒቨርሲቲ | Yuunivarsiitii Mattuu - We are dedicated to serve",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://autodiscover.meu.edu.et/",
+        "host": "autodiscover.meu.edu.et",
+        "kind": "autodiscover",
+        "http_status": 400,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "autodiscover",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://cpanel.meu.edu.et/",
+        "host": "cpanel.meu.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "cPanel Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "cpanel",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": false
+      },
+      {
+        "url": "https://gdas.meu.edu.et/",
+        "host": "gdas.meu.edu.et",
+        "kind": "other",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "gdas",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://ict.meu.edu.et/",
+        "host": "ict.meu.edu.et",
+        "kind": "ict_unit",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Mattu University | መቱ ዩኒቨርሲቲ | Yuunivarsiitii Mattuu - We are dedicated to serve",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ict",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://irs.meu.edu.et/",
+        "host": "irs.meu.edu.et",
+        "kind": "research",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "irs",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webmail.meu.edu.et/",
+        "host": "m.meu.edu.et",
+        "kind": "email_login",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Webmail Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "m",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "webmail.meu.edu.et",
+          "www.m.meu.edu.et"
+        ]
+      },
+      {
+        "url": "https://mail.ict.meu.edu.et/",
+        "host": "mail.ict.meu.edu.et",
+        "kind": "email_login",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Mattu University | መቱ ዩኒቨርሲቲ | Yuunivarsiitii Mattuu - We are dedicated to serve",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail.ict",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://mail.meu.edu.et/",
+        "host": "mail.meu.edu.et",
+        "kind": "email_login",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Mattu University | መቱ ዩኒቨርሲቲ | Yuunivarsiitii Mattuu - We are dedicated to serve",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://meuirs.meu.edu.et/",
+        "host": "meuirs.meu.edu.et",
+        "kind": "other",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "meuirs",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://repsys.meu.edu.et/",
+        "host": "repsys.meu.edu.et",
+        "kind": "research",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "repsys",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webdisk.meu.edu.et/",
+        "host": "webdisk.meu.edu.et",
+        "kind": "other",
+        "http_status": 401,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebdisk",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.gdas.meu.edu.et/",
+        "host": "www.gdas.meu.edu.et",
+        "kind": "other",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "gdas",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.ict.meu.edu.et/",
+        "host": "www.ict.meu.edu.et",
+        "kind": "ict_unit",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Mattu University | መቱ ዩኒቨርሲቲ | Yuunivarsiitii Mattuu - We are dedicated to serve",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ict",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.irs.meu.edu.et/",
+        "host": "www.irs.meu.edu.et",
+        "kind": "research",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "irs",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.meuirs.meu.edu.et/",
+        "host": "www.meuirs.meu.edu.et",
+        "kind": "other",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "meuirs",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.repsys.meu.edu.et/",
+        "host": "www.repsys.meu.edu.et",
+        "kind": "research",
+        "http_status": 404,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "repsys",
+        "ct_issued_but_absent": true,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "meu.edu.et": {
+        "8.8.8.8": [
+          "198.49.72.194"
+        ],
+        "1.1.1.1": [
+          "198.49.72.194"
+        ]
+      },
+      "meustudent.edu.et": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "mizan-tepi-university",
+    "name": "Mizan-Tepi University",
+    "type": "public-university",
+    "city": "Mizan Teferi",
+    "region": "South West Ethiopia",
+    "domains": [
+      "mtu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://mtu.edu.et/",
+        "host": "mtu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Mizan-Tepi University | Home",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.mtu.edu.et/",
+        "host": "www.mtu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Mizan-Tepi University | Home",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "mtu.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.150"
+        ],
+        "1.1.1.1": [
+          "213.55.96.150"
+        ]
+      }
+    }
+  },
+  {
+    "id": "oda-bultum-university",
+    "name": "Oda Bultum University",
+    "type": "public-university",
+    "city": "Chiro",
+    "region": "Oromia",
+    "domains": [
+      "obu.edu.et"
+    ],
+    "surfaces": [],
+    "domain_verified": null,
+    "dns": {
+      "obu.edu.et": {
+        "8.8.8.8": [
+          "196.189.149.141"
+        ],
+        "1.1.1.1": [
+          "196.189.149.141"
+        ]
+      }
+    }
+  },
+  {
+    "id": "oromia-state-university",
+    "name": "Oromia State University",
+    "type": "public-university",
+    "city": "Ziway",
+    "region": "Oromia",
+    "domains": [
+      "osu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://osu.edu.et/",
+        "host": "osu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Home | Oromia State University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.osu.edu.et/",
+        "host": "www.osu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Home | Oromia State University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://mail.osu.edu.et/",
+        "host": "mail.osu.edu.et",
+        "kind": "email_login",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Home | Oromia State University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "mail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "osu.edu.et": {
+        "8.8.8.8": [
+          "162.221.189.194"
+        ],
+        "1.1.1.1": [
+          "162.221.189.194"
+        ]
+      }
+    }
+  },
+  {
+    "id": "raya-university",
+    "name": "Raya University",
+    "type": "public-university",
+    "city": "Maychew",
+    "region": "Tigray",
+    "domains": [
+      "rayu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.rayu.edu.et/",
+        "host": "rayu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Raya University ራያ ዩኒቨርሲቲ Knowledge for Societal Change!",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.rayu.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "rayu.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.153"
+        ],
+        "1.1.1.1": [
+          "213.55.96.153"
+        ]
+      }
+    }
+  },
+  {
+    "id": "selale-university",
+    "name": "Selale University",
+    "type": "public-university",
+    "city": "Fiche",
+    "region": "Oromia",
+    "domains": [
+      "slu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://slu.edu.et/",
+        "host": "slu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Salale University | Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.slu.edu.et/",
+        "host": "www.slu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Salale University | Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "slu.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.154"
+        ],
+        "1.1.1.1": [
+          "213.55.96.154"
+        ]
+      }
+    }
+  },
+  {
+    "id": "semera-university",
+    "name": "Semera University",
+    "type": "public-university",
+    "city": "Semera",
+    "region": "Afar",
+    "domains": [
+      "su.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://su.edu.et/",
+        "host": "su.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Home - Samara University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.su.edu.et",
+          "mail.su.edu.et"
+        ]
+      },
+      {
+        "url": "https://autodiscover.su.edu.et/",
+        "host": "autodiscover.su.edu.et",
+        "kind": "autodiscover",
+        "http_status": 400,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "autodiscover",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://cpanel.su.edu.et/",
+        "host": "cpanel.su.edu.et",
+        "kind": "infrastructure_control",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "cPanel Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "cpanel",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": false
+      },
+      {
+        "url": "https://webdisk.su.edu.et/",
+        "host": "webdisk.su.edu.et",
+        "kind": "other",
+        "http_status": 401,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebdisk",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://webmail.su.edu.et/",
+        "host": "webmail.su.edu.et",
+        "kind": "other",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Webmail Login",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "ebmail",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "su.edu.et": {
+        "8.8.8.8": [
+          "91.204.209.24"
+        ],
+        "1.1.1.1": [
+          "91.204.209.24"
+        ]
+      }
+    }
+  },
+  {
+    "id": "university-of-gondar",
+    "name": "University of Gondar",
+    "type": "public-university",
+    "city": "Gondar",
+    "region": "Amhara",
+    "domains": [
+      "uog.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://uog.edu.et/",
+        "host": "uog.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache",
+        "title": "University of Gondar Official Website University of Gondar Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.uog.edu.et"
+        ]
+      },
+      {
+        "url": "https://moodle.uog.edu.et/dhis-web-commons/security/login.action",
+        "host": "moodle.uog.edu.et",
+        "kind": "elearning",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.18.0 (Ubuntu)",
+        "title": "DHIS 2",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "moodle",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "uog.edu.et": {
+        "8.8.8.8": [
+          "198.12.222.31"
+        ],
+        "1.1.1.1": [
+          "198.12.222.31"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wachamo-university",
+    "name": "Wachamo University",
+    "type": "public-university",
+    "city": "Hosaena",
+    "region": "Central Ethiopia",
+    "domains": [
+      "wcu.edu.et"
+    ],
+    "surfaces": [],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "wcu.edu.et": {
+        "8.8.8.8": [
+          "172.67.217.103",
+          "104.21.86.92"
+        ],
+        "1.1.1.1": [
+          "104.21.86.92",
+          "172.67.217.103"
+        ]
+      }
+    }
+  },
+  {
+    "id": "werabe-university",
+    "name": "Werabe University",
+    "type": "public-university",
+    "city": "Werabe",
+    "region": "Central Ethiopia",
+    "domains": [
+      "wru.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://wru.edu.et/",
+        "host": "wru.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache",
+        "title": "Werabe University Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.wru.edu.et/",
+        "host": "www.wru.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "Apache",
+        "title": "Werabe University Official Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "wru.edu.et": {
+        "8.8.8.8": [
+          "185.151.30.180"
+        ],
+        "1.1.1.1": [
+          "185.151.30.180"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wolaita-sodo-university",
+    "name": "Wolaita Sodo University",
+    "type": "public-university",
+    "city": "Wolaita Sodo",
+    "region": "South Ethiopia",
+    "domains": [
+      "wsu.edu.et"
+    ],
+    "surfaces": [],
+    "domain_verified": null,
+    "dns": {
+      "wsu.edu.et": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "woldia-university",
+    "name": "Woldia University",
+    "type": "public-university",
+    "city": "Woldia",
+    "region": "Amhara",
+    "domains": [
+      "wldu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://wldu.edu.et/",
+        "host": "wldu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "LiteSpeed",
+        "title": "Woldia University Offial Website",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.wldu.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "wldu.edu.et": {
+        "8.8.8.8": [
+          "209.42.31.99"
+        ],
+        "1.1.1.1": [
+          "209.42.31.99"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wolkite-university",
+    "name": "Wolkite University",
+    "type": "public-university",
+    "city": "Wolkite",
+    "region": "Central Ethiopia",
+    "domains": [
+      "wku.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://www.wku.edu.et/index.php/en",
+        "host": "www.wku.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx/1.24.0 (Ubuntu)",
+        "title": "Wolkite University - HOME",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "wku.edu.et": {
+        "8.8.8.8": [],
+        "1.1.1.1": []
+      }
+    }
+  },
+  {
+    "id": "wollega-university",
+    "name": "Wollega University",
+    "type": "public-university",
+    "city": "Nekemte",
+    "region": "Oromia",
+    "domains": [
+      "wollegauniversity.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://wollegauniversity.edu.et/",
+        "host": "wollegauniversity.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Wollega University Official Website | Icon of Quality and Relevance",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      },
+      {
+        "url": "https://www.wollegauniversity.edu.et/",
+        "host": "www.wollegauniversity.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Wollega University Official Website | Icon of Quality and Relevance",
+        "discovered_via": "convention",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true
+      }
+    ],
+    "domain_verified": "2026-12-08",
+    "dns": {
+      "wollegauniversity.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.153"
+        ],
+        "1.1.1.1": [
+          "213.55.96.153"
+        ]
+      }
+    }
+  },
+  {
+    "id": "wollo-university",
+    "name": "Wollo University",
+    "type": "public-university",
+    "city": "Dessie",
+    "region": "Amhara",
+    "domains": [
+      "wu.edu.et"
+    ],
+    "surfaces": [
+      {
+        "url": "https://wu.edu.et/",
+        "host": "wu.edu.et",
+        "kind": "public_site",
+        "http_status": 200,
+        "scheme": "https",
+        "server": "nginx",
+        "title": "Wollo University",
+        "discovered_via": "certificate_transparency",
+        "verified": true,
+        "subdomain": "@",
+        "ct_issued_but_absent": false,
+        "hosted_provider": null,
+        "publish": true,
+        "aliases": [
+          "www.wu.edu.et"
+        ]
+      }
+    ],
+    "domain_verified": null,
+    "dns": {
+      "wu.edu.et": {
+        "8.8.8.8": [
+          "213.55.96.153"
+        ],
+        "1.1.1.1": [
+          "213.55.96.153"
+        ]
+      }
+    }
+  }
+]
