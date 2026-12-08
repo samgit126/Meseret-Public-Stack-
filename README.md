@@ -19,7 +19,7 @@ Two numbers per institution:
 ## Status
 
 Prototype. Registry of 41 institutions, 115 verified service surfaces, 8 withheld by publication policy.
-Dashboard: [URL]
+Dashboard: https://samgit126.github.io/Meseret-Public-Stack-/
 Dataset: [link to the release]
 Method: [METHOD.md](METHOD.md)
 Scanning boundary: [DISCLOSURE.md](DISCLOSURE.md)
@@ -31,6 +31,19 @@ and the scheduling system team. The Wollo case study therefore includes systems 
 maintain, and the first findings published are my own institution's. Wollo's ICT
 Directorate reviews Wollo's findings before publication. Other institutions are
 published in aggregate until they have been notified individually.
+
+## What is published, and what is not
+
+Two rules, enforced in `docs/build_data.py` rather than left to whoever edits the page:
+
+1. An institution is named on the dashboard only after it has seen its own findings.
+   Everything else keeps its region and loses its name.
+2. A third party host is named only once `data/owners.json` has a reviewed rule for it.
+   Unreviewed hosts are counted but never named, so a suspected injection or a lookalike
+   domain cannot reach the dashboard by accident. It goes to the institution instead.
+
+This project publishes dependency and continuity facts. Security findings go privately to
+the affected institution and appear nowhere here.
 
 ## How it works
 

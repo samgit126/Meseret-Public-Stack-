@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" data-palette="#2a78d6,#eb6834">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meseret / Public Stack</title>
+<meta name="description" content="What Ethiopia's public universities depend on, measured from public pages.">
+<style>
+:root{
+  color-scheme: light;
+  --surface-0:#f7f7f5; --surface-1:#fcfcfb; --surface-2:#f0efec;
+  --line:#dddcd7; --line-soft:#e9e8e4;
+  --ink:#0b0b0b; --ink-2:#52514e; --ink-3:#7a7873;
+  --series-1:#2a78d6; --series-2:#eb6834;
+  --grid:#e9e8e4; --warn:#9a3b12;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --surface-0:#121211; --surface-1:#1a1a19; --surface-2:#232322;
+    --line:#35352f; --line-soft:#2a2a28;
+    --ink:#ffffff; --ink-2:#c3c2b7; --ink-3:#8e8d84;
+    --series-1:#3987e5; --series-2:#d95926;
+    --grid:#2a2a28; --warn:#e8a07a;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --surface-0:#121211; --surface-1:#1a1a19; --surface-2:#232322;
+  --line:#35352f; --line-soft:#2a2a28;
+  --ink:#ffffff; --ink-2:#c3c2b7; --ink-3:#8e8d84;
+  --series-1:#3987e5; --series-2:#d95926;
+  --grid:#2a2a28; --warn:#e8a07a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--surface-0); color:var(--ink);
+  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px 64px}
+header{border-bottom:1px solid var(--line);margin-bottom:22px}
+.head-in{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;padding:22px 0 14px}
+h1{font-size:19px;margin:0;letter-spacing:-.01em}
+h1 span{color:var(--ink-3);font-weight:400}
+.sub{color:var(--ink-2);font-size:13.5px;margin:0 0 14px;max-width:62ch}
+.spacer{flex:1}
+button.theme{
+  background:var(--surface-1);color:var(--ink-2);border:1px solid var(--line);
+  border-radius:6px;padding:5px 10px;font-size:12.5px;cursor:pointer;font-family:inherit;
+}
+nav{display:flex;gap:2px;flex-wrap:wrap;margin-bottom:4px}
+nav button{
+  background:none;border:none;border-bottom:2px solid transparent;color:var(--ink-2);
+  padding:8px 12px;font:inherit;font-size:13.5px;cursor:pointer;
+}
+nav button[aria-current="true"]{color:var(--ink);border-bottom-color:var(--series-1);font-weight:600}
+h2{font-size:15.5px;margin:30px 0 4px;letter-spacing:-.005em}
+h3{font-size:13px;margin:22px 0 6px;color:var(--ink-2);font-weight:600;
+   text-transform:uppercase;letter-spacing:.05em}
+p.note{color:var(--ink-2);font-size:13px;margin:4px 0 14px;max-width:72ch}
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));margin:14px 0 8px}
+.tile{background:var(--surface-1);border:1px solid var(--line);border-radius:9px;padding:13px 14px}
+.tile .n{font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.tile .k{font-size:12px;color:var(--ink-2);margin-top:5px;line-height:1.4}
+.tile.hero .n{font-size:34px}
+.card{background:var(--surface-1);border:1px solid var(--line);border-radius:9px;padding:15px 16px;margin:12px 0}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-2);margin:2px 0 10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.lbl{fill:var(--ink-2)}
+.val{fill:var(--ink);font-variant-numeric:tabular-nums}
+.gridline{stroke:var(--grid);stroke-width:1}
+.bar{transition:opacity .12s}
+.bar:hover{opacity:.78}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line-soft);vertical-align:top}
+th{color:var(--ink-2);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em;
+   cursor:pointer;white-space:nowrap}
+th[aria-sort]{color:var(--ink)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.named td{background:var(--surface-2)}
+.pill{display:inline-block;font-size:11px;padding:1px 6px;border-radius:99px;
+      border:1px solid var(--line);color:var(--ink-2);white-space:nowrap}
+.policy{border-left:3px solid var(--series-2);padding:11px 14px;background:var(--surface-1);
+        border-radius:0 8px 8px 0;margin:16px 0;font-size:13px;color:var(--ink-2)}
+.policy b{color:var(--ink)}
+a{color:var(--series-1)}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;
+     background:var(--surface-2);padding:1px 5px;border-radius:4px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;font-size:13px;margin:8px 0}
+.kv dt{color:var(--ink-2)}
+.kv dd{margin:0}
+.surf{border:1px solid var(--line);border-radius:8px;padding:11px 13px;margin:9px 0;background:var(--surface-1)}
+.surf h4{margin:0 0 5px;font-size:13.5px;font-weight:600;word-break:break-all}
+.surf .meta{font-size:12.5px;color:var(--ink-2)}
+.gone{color:var(--warn);font-weight:600}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--surface-1);
+     padding:6px 9px;border-radius:6px;font-size:12px;opacity:0;transition:opacity .1s;z-index:9;
+     max-width:260px;line-height:1.4}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);
+       color:var(--ink-3);font-size:12.5px}
+@media (max-width:560px){
+  .tile .n{font-size:22px} .tile.hero .n{font-size:28px}
+  th,td{padding:6px 5px;font-size:12.5px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="head-in">
+    <h1>Meseret <span>/ Public Stack</span></h1>
+    <div class="spacer"></div>
+    <button class="theme" id="theme">Theme</button>
+  </div>
+  <p class="sub">What Ethiopia's public universities depend on, measured from pages any
+  visitor can open, with the method and the data published alongside.</p>
+  <nav id="nav"></nav>
+</div></header>
+<div class="wrap" id="view"></div>
+<div class="tip" id="tip"></div>
+
+<script src="data.js"></script>
+<script>
+if (!window.MESERET) {
+  document.getElementById('view').innerHTML =
+    '<p class="note">data.js did not load. Run <code>python3 docs/build_data.py</code>.</p>';
+  throw new Error('no data');
+}
+const D = window.MESERET;
+const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content; };
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pct = (x) => (x * 100).toFixed(0) + '%';
+const tip = document.getElementById('tip');
+
+function hover(el, html) {
+  el.addEventListener('pointerenter', e => { tip.innerHTML = html; tip.style.opacity = 1; });
+  el.addEventListener('pointermove', e => {
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 10) + 'px';
+    tip.style.top = (e.clientY + 16) + 'px';
+  });
+  el.addEventListener('pointerleave', () => { tip.style.opacity = 0; });
+}
+
+/* Horizontal bars, one series. Magnitude by length from a zero baseline, 4px rounded
+   data-end, 2px gap between bars, recessive gridlines, value labelled at the end. */
+function barsH(rows, opts = {}) {
+  const w = 680, rowH = opts.rowH || 26, gap = 2, padL = opts.padL || 150, padR = 54;
+  const h = rows.length * rowH;
+  const max = Math.max(...rows.map(r => r.v), 1);
+  const x = v => (v / max) * (w - padL - padR);
+  const ticks = [0, .25, .5, .75, 1].map(f => Math.round(max * f));
+  let g = '';
+  ticks.forEach(t => {
+    g += `<line class="gridline" x1="${padL + x(t)}" y1="0" x2="${padL + x(t)}" y2="${h}"/>`;
+  });
+  rows.forEach((r, i) => {
+    const y = i * rowH, bh = rowH - gap * 2, bw = Math.max(x(r.v), 2);
+    g += `<text class="lbl" x="${padL - 10}" y="${y + bh / 2 + 6}" text-anchor="end">${esc(r.k)}</text>`;
+    g += `<rect class="bar" data-tip="${esc(r.tip || r.k + ': ' + r.v)}" x="${padL}" y="${y + gap}"
+            width="${bw}" height="${bh}" rx="4" fill="${r.fill || 'var(--series-1)'}"/>`;
+    g += `<text class="val" x="${padL + bw + 8}" y="${y + bh / 2 + 6}">${esc(r.label || r.v)}</text>`;
+  });
+  const svg = $(`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(opts.alt || '')}">${g}</svg>`);
+  return svg;
+}
+
+/* Two series, grouped. Ethiopia against abroad, so the comparison is a pair per row
+   rather than a stack: each bar keeps its own zero baseline. */
+function barsGrouped(rows, opts = {}) {
+  const w = 680, rowH = 38, padL = opts.padL || 150, padR = 60, gap = 2;
+  const h = rows.length * rowH;
+  const max = Math.max(...rows.map(r => Math.max(r.a, r.b)), 1);
+  const x = v => (v / max) * (w - padL - padR);
+  let g = '';
+  [0, .5, 1].forEach(f => {
+    const t = max * f;
+    g += `<line class="gridline" x1="${padL + x(t)}" y1="0" x2="${padL + x(t)}" y2="${h}"/>`;
+  });
+  rows.forEach((r, i) => {
+    const y = i * rowH, bh = (rowH - gap * 3) / 2;
+    g += `<text class="lbl" x="${padL - 10}" y="${y + rowH / 2 + 4}" text-anchor="end">${esc(r.k)}</text>`;
+    [[r.a, 'var(--series-1)', 'in Ethiopia'], [r.b, 'var(--series-2)', 'abroad']].forEach((s, j) => {
+      const by = y + gap + j * (bh + gap), bw = Math.max(x(s[0]), s[0] ? 2 : 0);
+      if (s[0]) {
+        g += `<rect class="bar" data-tip="${esc(r.k + ': ' + s[0] + ' ' + s[2])}" x="${padL}" y="${by}"
+                width="${bw}" height="${bh}" rx="4" fill="${s[1]}"/>`;
+        g += `<text class="val" x="${padL + bw + 7}" y="${by + bh / 2 + 4}">${s[0]}</text>`;
+      }
+    });
+  });
+  return $(`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(opts.alt || '')}">${g}</svg>`);
+}
+
+function wireTips(root) {
+  root.querySelectorAll('[data-tip]').forEach(el => hover(el, esc(el.dataset.tip)));
+}
+
+const A = D.aggregate, P = D.policy;
+
+const VIEWS = {
+'Overview': () => {
+  const f = document.createDocumentFragment();
+  const emailAbroad = (D.hosting_by_kind.find(r => r.kind === 'email_login') || {abroad:0}).abroad
+                    + (D.hosting_by_kind.find(r => r.kind === 'autodiscover') || {abroad:0}).abroad;
+  f.append($(`
+  <div class="tiles">
+    <div class="tile hero"><div class="n">${A.cert_issued_but_gone}</div>
+      <div class="k">services that held a TLS certificate and no longer resolve at all</div></div>
+    <div class="tile hero"><div class="n">${pct(A.largest_owner.share)}</div>
+      <div class="k">of all third-party requests go to one company, ${esc(A.largest_owner.owner)}</div></div>
+    <div class="tile"><div class="n">${A.institutions}</div>
+      <div class="k">public institutions, ${A.surfaces} service surfaces</div></div>
+    <div class="tile"><div class="n">${A.institutions_with_foreign_third_party}</div>
+      <div class="k">institutions loading at least one foreign third party</div></div>
+    <div class="tile"><div class="n">${A.institutions_with_third_party_on_auth_surface}</div>
+      <div class="k">institutions with a third party on a page people must log in to</div></div>
+    <div class="tile"><div class="n">${emailAbroad}</div>
+      <div class="k">institutional email surfaces served from outside Ethiopia</div></div>
+    <div class="tile"><div class="n">${A.tls_invalid_or_expiring}</div>
+      <div class="k">certificates invalid or expiring within 30 days, of ${A.tls_checked} checked</div></div>
+    <div class="tile"><div class="n">${A.ai_api_hosts.length}</div>
+      <div class="k">foreign AI endpoints found. A baseline, measured before the wave</div></div>
+  </div>`));
+
+  f.append($(`<h2>Who the dependencies belong to</h2>
+    <p class="note">Each third-party host observed on a public page, counted once per surface and
+    grouped by the company that owns it. Hosts without a reviewed entry in
+    <code>owners.json</code> are counted but never named.</p>`));
+  const c1 = $(`<div class="card"></div>`).firstElementChild;
+  c1.append(barsH(D.owners.slice(0, 10).map(o => ({
+    k: o.owner, v: o.observations,
+    fill: o.owner === 'Unreviewed, name withheld' ? 'var(--ink-3)' : 'var(--series-1)',
+    tip: o.owner + ': ' + o.observations + ' observations'
+  })), {alt: 'Third-party observations by owner'}));
+  f.append(c1);
+
+  f.append($(`<h2>What those dependencies are for</h2>`));
+  const c2 = $(`<div class="card"></div>`).firstElementChild;
+  c2.append(barsH(D.categories.map(c => ({
+    k: c.category.replace(/_/g, ' '), v: c.observations,
+    fill: c.category === 'unclassified' ? 'var(--ink-3)' : 'var(--series-1)'
+  })), {padL: 120, alt: 'Third-party observations by category'}));
+  f.append(c2);
+
+  f.append($(`<h2>Where each kind of service is hosted</h2>
+    <p class="note">Origin country of the server, by what the surface is for. A marketing page
+    hosted abroad is untidy. Institutional email and student portals hosted abroad is a
+    different question.</p>`));
+  const c3 = $(`<div class="card">
+    <div class="legend"><span><i style="background:var(--series-1)"></i>in Ethiopia</span>
+    <span><i style="background:var(--series-2)"></i>abroad</span></div></div>`).firstElementChild;
+  c3.append(barsGrouped(D.hosting_by_kind.filter(r => r.total > 1).map(r => ({
+    k: r.kind.replace(/_/g, ' '), a: r.ET, b: r.abroad
+  })), {padL: 130, alt: 'Hosting country by surface kind'}));
+  f.append(c3);
+  return f;
+},
+
+'Institutions': () => {
+  const f = document.createDocumentFragment();
+  f.append($(`<h2>Every institution scored</h2>
+  <p class="note">Two scores, both 0 to 1, both computed from the published weights in
+  <code>METHOD.md</code>. Coverage says how much of each formula was measurable for that
+  institution: a score built from half the components says so rather than pretending.
+  Sort by any column.</p>`));
+  f.append($(`<div class="policy"><b>${P.institutions_withheld} of ${D.institutions.length}
+    institutions are not named here.</b> Each one sees its own findings before its name is
+    published. Wollo University is named because it is the author's own employer and has been
+    shown its results first. Notify an institution, add its id to the build, rebuild.</div>`));
+  const rows = D.institutions.slice();
+  const cols = [
+    ['label', 'Institution', 0], ['region', 'Region', 0],
+    ['surfaces_scored', 'Surfaces', 1], ['dependency', 'Dependency', 1],
+    ['dependency_coverage', 'Cov.', 1], ['continuity', 'Continuity', 1],
+    ['continuity_coverage', 'Cov.', 1], ['foreign_owners', 'Foreign owners', 1],
+    ['cert_issued_but_gone', 'Gone', 1]];
+  const tbl = $(`<div class="card" style="overflow-x:auto"><table><thead><tr>${
+    cols.map(c => `<th class="${c[2] ? 'num' : ''}" data-k="${c[0]}">${c[1]}</th>`).join('')
+  }</tr></thead><tbody></tbody></table></div>`).firstElementChild;
+  const tb = tbl.querySelector('tbody');
+  const draw = () => {
+    tb.innerHTML = rows.map(r => `<tr class="${r.named ? 'named' : ''}">
+      <td>${esc(r.label)}${r.named ? ' <span class="pill">named</span>' : ''}</td>
+      <td>${esc(r.region || '')}</td>
+      <td class="num">${r.surfaces_scored}</td>
+      <td class="num">${r.dependency == null ? '--' : r.dependency.toFixed(3)}</td>
+      <td class="num">${r.dependency_coverage == null ? '--' : pct(r.dependency_coverage)}</td>
+      <td class="num">${r.continuity == null ? '--' : r.continuity.toFixed(3)}</td>
+      <td class="num">${r.continuity_coverage == null ? '--' : pct(r.continuity_coverage)}</td>
+      <td class="num">${r.foreign_owners}</td>
+      <td class="num">${r.cert_issued_but_gone}</td></tr>`).join('');
+  };
+  let dir = 1, key = 'dependency';   // 1 = largest first
+  const sort = () => {
+    rows.sort((a, b) => {
+      const x = a[key], y = b[key];
+      if (typeof x === 'string' || typeof y === 'string')
+        return dir * String(x || '').localeCompare(String(y || ''));
+      return dir * ((y == null ? -1 : y) - (x == null ? -1 : x));
+    });
+    draw();
+  };
+  tbl.querySelectorAll('th').forEach(th => th.addEventListener('click', () => {
+    if (key === th.dataset.k) dir = -dir; else { key = th.dataset.k; dir = 1; }
+    tbl.querySelectorAll('th').forEach(t => t.removeAttribute('aria-sort'));
+    th.setAttribute('aria-sort', dir > 0 ? 'descending' : 'ascending');
+    sort();
+  }));
+  sort();
+  f.append(tbl);
+
+  f.append($(`<h2>The commonest dependencies, and what replaces them</h2>
+  <p class="note">Mapping dependency is only half of it. Every reviewed host in
+  <code>owners.json</code> carries the alternative that removes it.</p>`));
+  f.append($(`<div class="card" style="overflow-x:auto"><table><thead><tr>
+    <th>Host</th><th>Owner</th><th class="num">Inst.</th><th>Replace with</th></tr></thead>
+    <tbody>${D.fixes.map(x => `<tr><td><code>${esc(x.host)}</code></td>
+      <td>${esc(x.owner)} <span class="pill">${esc(x.owner_country)}</span></td>
+      <td class="num">${x.institutions}</td>
+      <td>${esc(x.alternative || '')}</td></tr>`).join('')}</tbody></table></div>`));
+  return f;
+},
+
+'Case study': () => {
+  const f = document.createDocumentFragment();
+  const c = D.case_study;
+  if (!c) { f.append($(`<p class="note">No named case study in this build.</p>`)); return f; }
+  const d = c.score.external_dependency, k = c.score.continuity_risk;
+  f.append($(`<h2>${esc(c.name)}</h2>
+  <p class="note">${esc(c.city || '')}${c.region ? ', ' + esc(c.region) : ''}. Named in full because
+  the author works here and is a member of the website development team and the scheduling
+  system team. The first institution this project holds to account is the one that employs
+  him, and these findings were shown to the ICT Directorate before publication.</p>
+  <div class="tiles">
+    <div class="tile"><div class="n">${d.score == null ? '--' : d.score.toFixed(3)}</div>
+      <div class="k">external dependency, ${pct(d.weight_coverage)} of the formula measurable</div></div>
+    <div class="tile"><div class="n">${k.score == null ? '--' : k.score.toFixed(3)}</div>
+      <div class="k">continuity risk, ${pct(k.weight_coverage)} measurable</div></div>
+    <div class="tile"><div class="n">${k.components.ct_issued_but_unresolved}</div>
+      <div class="k">hosts that held a certificate and no longer resolve</div></div>
+    <div class="tile"><div class="n">${d.components.distinct_foreign_owners.length}</div>
+      <div class="k">distinct foreign owners: ${esc(d.components.distinct_foreign_owners.join(', ') || 'none')}</div></div>
+  </div>
+  <h3>Every surface, as measured</h3>`));
+  c.surfaces.forEach(s => {
+    const bits = [];
+    if (s.status) bits.push('HTTP ' + s.status);
+    if (s.resolution && s.resolution !== 'resolved') bits.push('<span class="gone">does not resolve</span>');
+    if (s.cert_issued_but_gone) bits.push('<span class="gone">certificate was issued, host is gone</span>');
+    if (s.skipped && s.skipped !== 'does not resolve') bits.push(esc(s.skipped));
+    if (s.origin_country) bits.push('origin ' + esc(s.origin_country) +
+      (s.origin_asn_org ? ' &middot; ' + esc(s.origin_asn_org) : ''));
+    if (s.tls_days != null) bits.push('cert ' + esc(s.tls_issuer || '') + ', ' + s.tls_days + ' days left');
+    if (s.platform) bits.push('platform ' + esc(String(s.platform).replace(/\s+/g, ' ')));
+    if (s.libraries.length) bits.push(s.libraries.map(l => esc(l.name + ' ' + (l.version || '?'))).join(', '));
+    const tp = s.third_parties.length
+      ? '<div class="meta" style="margin-top:6px">third parties: ' + s.third_parties.map(t =>
+          `<code>${esc(t.host)}</code> <span class="pill">${esc(t.category || '')}</span>`).join(' ') + '</div>'
+      : '';
+    const un = s.unreviewed_third_parties
+      ? `<div class="meta" style="margin-top:4px">${s.unreviewed_third_parties} unreviewed host(s), not named</div>` : '';
+    f.append($(`<div class="surf"><h4>${esc(s.url)}</h4>
+      <div class="meta"><span class="pill">${esc(s.kind || '')}</span> ${bits.join(' &middot; ')}</div>
+      ${tp}${un}</div>`));
+  });
+  return f;
+},
+
+'Method': () => $(`
+  <h2>How this is measured</h2>
+  <p class="note">Method version <code>${esc(D.method_version)}</code>, generated
+  ${esc(D.generated)}. Vantage <code>${esc(A.vantage)}</code>. Reachability is a property of a
+  service and the network it was reached from, so every record carries the network it was
+  captured from, and nothing here is presented as a property of a service alone.</p>
+
+  <h3>What the scanner does, and never does</h3>
+  <p class="note">One page load per surface, in a headless browser, recording what the page
+  asks a visitor's browser to fetch. No login attempts, no form submission, no port scanning,
+  no directory brute forcing, no vulnerability probing, no link following. robots.txt is
+  honoured without exception: <b>${A.robots_blocked} surfaces here could not be measured
+  because the institution disallows automated access</b>, and that gap is published as a
+  number rather than quietly closed.</p>
+
+  <h3>What is held back, and why</h3>
+  <p class="note">This project publishes dependency and continuity facts, not security
+  findings. ${P.surfaces_withheld_by_policy} surfaces are excluded from capture entirely.
+  ${P.unreviewed_observations} third-party observations are counted but their hostnames are
+  not shown, because a host is named only after a human has reviewed it and written a rule
+  for it. That is deliberate: it means a suspected injection or a lookalike domain cannot
+  reach this page by accident, and goes to the affected institution instead.</p>
+
+  <h3>The two scores</h3>
+  <p class="note">Each component is normalised to 0 to 1, then weighted. Weights are published
+  here, versioned with the method, and never changed without bumping the version. Every score
+  ships with a coverage figure, and <b>scores are not comparable across institutions with very
+  different coverage</b>. Read the components, not the ranking.</p>
+  <div class="card"><table><thead><tr><th>Component</th><th class="num">Weight</th></tr></thead>
+  <tbody>
+  <tr><td colspan="2"><b>External dependency</b></td></tr>
+  ${Object.entries(D.weights.external_dependency).map(([k, v]) =>
+    `<tr><td>${esc(k.replace(/_/g, ' '))}</td><td class="num">${v.toFixed(2)}</td></tr>`).join('')}
+  <tr><td colspan="2"><b>Continuity risk</b></td></tr>
+  ${Object.entries(D.weights.continuity_risk).map(([k, v]) =>
+    `<tr><td>${esc(k.replace(/_/g, ' '))}</td><td class="num">${v.toFixed(2)}</td></tr>`).join('')}
+  </tbody></table></div>
+
+  <h3>Stated limits</h3>
+  <p class="note">Years since upstream release is a <b>proxy</b> for maintenance, not a count of
+  maintainers. Certificate transparency lists only hostnames issued a logged certificate, so the
+  surface list is a lower bound and never an inventory. Unknown ownership counts as foreign,
+  which is deliberately conservative. Version detection depends on what a page discloses: a page
+  that discloses nothing is recorded as unknown, not as current.</p>
+
+  <h3>This page depends on nothing foreign</h3>
+  <p class="note">No external fonts, no content delivery network, no analytics, no framework.
+  A dashboard about dependency that needed a foreign CDN to render would argue against itself.</p>
+
+  <h3>Read it yourself</h3>
+  <p class="note">The method, the scanner, the owner table with its replacements, and the data
+  are all in the repository. If a number on this page cannot be reproduced from the published
+  dataset, that is a bug worth an issue.</p>`)
+};
+
+const nav = document.getElementById('nav'), view = document.getElementById('view');
+let cur = 'Overview';
+function render() {
+  nav.innerHTML = '';
+  Object.keys(VIEWS).forEach(k => {
+    const b = document.createElement('button');
+    b.textContent = k;
+    if (k === cur) b.setAttribute('aria-current', 'true');
+    b.onclick = () => { cur = k; render(); scrollTo({top: 0}); };
+    nav.append(b);
+  });
+  view.innerHTML = '';
+  view.append(VIEWS[cur]());
+  view.append($(`<footer>Meseret / Public Stack &middot; method ${esc(D.method_version)}
+    &middot; generated ${esc(D.generated)} &middot; vantage ${esc(A.vantage)}</footer>`));
+  wireTips(view);
+}
+const T = document.getElementById('theme');
+T.onclick = () => {
+  const r = document.documentElement;
+  const now = r.getAttribute('data-theme')
+    || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  r.setAttribute('data-theme', now === 'dark' ? 'light' : 'dark');
+  try { localStorage.setItem('meseret-theme', r.getAttribute('data-theme')); } catch (e) {}
+};
+try { const s = localStorage.getItem('meseret-theme'); if (s) document.documentElement.setAttribute('data-theme', s); } catch (e) {}
+render();
+</script>
+</body>
+</html>
