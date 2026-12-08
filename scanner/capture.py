@@ -257,8 +257,10 @@ class Capturer:
 
         def on_request(r):
             try:
-                h = urllib.parse.urlparse(r.url).hostname or ""
                 pr = urllib.parse.urlparse(r.url)
+                h = pr.hostname or ""
+                if pr.scheme not in ("http", "https") or not h:
+                    return          # data:, blob: and about: are not dependencies
                 reqs.append({"host": h, "registrable": registrable(h),
                              "path": (pr.path or "") + ("?" + pr.query if pr.query else ""),
                              "resource_type": r.resource_type, "method": r.method,
