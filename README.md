@@ -67,8 +67,11 @@ own argument.
 
 ## Licences
 
-Code: [choose and add]
-Data in `data/`: [choose and add]
+- Scanner, classifier, dashboard and method: **AGPL-3.0**, in [LICENSE](LICENSE).
+  Anyone may run it, and anyone who runs it as a service shares their changes back. For a
+  project whose argument is against closed infrastructure, copyleft is the consistent choice.
+- The dataset in `data/`: **CC BY 4.0**, in [data/LICENSE](data/LICENSE). Reusable by
+  journalists, researchers and the institutions themselves, with attribution.
 
 ## Contact
 

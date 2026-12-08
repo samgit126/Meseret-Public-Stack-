@@ -1,6 +1,6 @@
 # Dataset
 
-Released under [choose a data licence and name it here].
+Released under **CC BY 4.0**. See [LICENSE](LICENSE) in this directory.
 
 Files:
 
