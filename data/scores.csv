@@ -1,0 +1,95 @@
+institution_id,institution_name,city,region,vantage,surfaces_scored,external_dependency,dep_weight_coverage,continuity_risk,con_weight_coverage,distinct_foreign_owners,ai_api_present,ct_issued_but_unresolved,unmaintained_components
+adama-science-and-technology-university,Adama Science and Technology University,Adama,Oromia,ET/Dessie/EthioTelecom,2,0.062,1.0,0.273,1.0,2,False,1,1
+adama-science-and-technology-university,Adama Science and Technology University,Adama,Oromia,sandbox/outside-ET,2,0.062,1.0,0.273,1.0,2,False,1,1
+addis-ababa-science-and-technology-university,Addis Ababa Science and Technology University,Addis Ababa,Addis Ababa,ET/Dessie/EthioTelecom,2,0.041,1.0,0.068,1.0,1,False,0,0
+addis-ababa-science-and-technology-university,Addis Ababa Science and Technology University,Addis Ababa,Addis Ababa,sandbox/outside-ET,2,0.041,1.0,0.068,1.0,1,False,0,0
+addis-ababa-university,Addis Ababa University,Addis Ababa,Addis Ababa,ET/Dessie/EthioTelecom,14,0.058,1.0,0.587,1.0,2,False,6,3
+addis-ababa-university,Addis Ababa University,Addis Ababa,Addis Ababa,sandbox/outside-ET,14,0.083,1.0,0.587,1.0,3,False,6,3
+adigrat-university,Adigrat University,Adigrat,Tigray,ET/Dessie/EthioTelecom,3,0.0,1.0,0.216,1.0,0,False,2,0
+adigrat-university,Adigrat University,Adigrat,Tigray,sandbox/outside-ET,3,0.0,1.0,0.216,1.0,0,False,2,0
+aksum-university,Aksum University,Aksum,Tigray,ET/Dessie/EthioTelecom,3,0.29,1.0,0.139,1.0,5,False,1,0
+aksum-university,Aksum University,Aksum,Tigray,sandbox/outside-ET,3,0.29,1.0,0.139,1.0,5,False,1,0
+ambo-university,Ambo University,Ambo,Oromia,ET/Dessie/EthioTelecom,2,0.111,1.0,0.078,0.85,2,False,0,0
+ambo-university,Ambo University,Ambo,Oromia,sandbox/outside-ET,2,0.111,1.0,0.078,0.85,2,False,0,0
+arba-minch-university,Arba Minch University,Arba Minch,South Ethiopia,ET/Dessie/EthioTelecom,10,0.059,1.0,0.471,1.0,1,False,4,1
+arba-minch-university,Arba Minch University,Arba Minch,South Ethiopia,sandbox/outside-ET,10,0.0,1.0,0.604,1.0,0,False,4,1
+arsi-university,Arsi University,Asella,Oromia,ET/Dessie/EthioTelecom,6,0.2,1.0,0.196,0.85,0,False,2,0
+arsi-university,Arsi University,Asella,Oromia,sandbox/outside-ET,6,0.2,1.0,0.196,0.85,0,False,2,0
+assosa-university,Assosa University,Assosa,Benishangul-Gumuz,ET/Dessie/EthioTelecom,1,0.079,1.0,0.049,1.0,1,False,0,0
+assosa-university,Assosa University,Assosa,Benishangul-Gumuz,sandbox/outside-ET,1,0.079,1.0,0.049,1.0,1,False,0,0
+bahir-dar-university,Bahir Dar University,Bahir Dar,Amhara,ET/Dessie/EthioTelecom,2,0.065,1.0,0.197,1.0,2,False,0,2
+bahir-dar-university,Bahir Dar University,Bahir Dar,Amhara,sandbox/outside-ET,2,0.065,1.0,0.197,1.0,2,False,0,2
+bonga-university,Bonga University,Bonga,South West Ethiopia,ET/Dessie/EthioTelecom,2,0.138,1.0,0.274,1.0,3,False,0,4
+bonga-university,Bonga University,Bonga,South West Ethiopia,sandbox/outside-ET,2,0.138,1.0,0.274,1.0,3,False,0,4
+bule-hora-university,Bule Hora University,Bule Hora,Oromia,ET/Dessie/EthioTelecom,2,0.0,0.5,0.0,0.65,0,False,0,0
+bule-hora-university,Bule Hora University,Bule Hora,Oromia,sandbox/outside-ET,2,0.0,0.5,0.0,0.65,0,False,0,0
+debre-berhan-university,Debre Berhan University,Debre Berhan,Amhara,ET/Dessie/EthioTelecom,2,0.099,1.0,0.313,1.0,2,False,1,2
+debre-berhan-university,Debre Berhan University,Debre Berhan,Amhara,sandbox/outside-ET,2,0.099,1.0,0.313,1.0,2,False,1,2
+debre-markos-university,Debre Markos University,Debre Markos,Amhara,ET/Dessie/EthioTelecom,5,0.0,0.8,0.385,0.65,0,False,3,0
+debre-markos-university,Debre Markos University,Debre Markos,Amhara,sandbox/outside-ET,5,0.0,1.0,0.385,0.65,0,False,3,0
+debre-tabor-university,Debre Tabor University,Debre Tabor,Amhara,ET/Dessie/EthioTelecom,10,0.248,1.0,0.4,1.0,1,False,4,0
+debre-tabor-university,Debre Tabor University,Debre Tabor,Amhara,sandbox/outside-ET,10,0.248,1.0,0.4,1.0,1,False,4,0
+dembi-dolo-university,Dembi Dolo University,Dembi Dolo,Oromia,ET/Dessie/EthioTelecom,2,0.0,1.0,0.0,0.85,0,False,0,0
+dembi-dolo-university,Dembi Dolo University,Dembi Dolo,Oromia,sandbox/outside-ET,2,0.0,1.0,0.0,0.85,0,False,0,0
+dilla-university,Dilla University,Dilla,Sidama,ET/Dessie/EthioTelecom,1,0.093,1.0,0.056,1.0,2,False,0,0
+dilla-university,Dilla University,Dilla,Sidama,sandbox/outside-ET,1,0.093,1.0,0.056,1.0,2,False,0,0
+dire-dawa-university,Dire Dawa University,Dire Dawa,Dire Dawa,ET/Dessie/EthioTelecom,2,0.099,1.0,0.249,1.0,3,False,0,0
+dire-dawa-university,Dire Dawa University,Dire Dawa,Dire Dawa,sandbox/outside-ET,2,0.099,1.0,0.249,1.0,3,False,0,0
+ethiopian-civil-service-university,Ethiopian Civil Service University,Addis Ababa,Addis Ababa,ET/Dessie/EthioTelecom,2,0.0,0.5,0.0,0.65,0,False,0,0
+ethiopian-civil-service-university,Ethiopian Civil Service University,Addis Ababa,Addis Ababa,sandbox/outside-ET,2,0.0,0.5,0.0,0.65,0,False,0,0
+ethiopian-police-university,Ethiopian Police University,Sendafa,Oromia,ET/Dessie/EthioTelecom,1,0.104,1.0,0.049,1.0,1,False,0,0
+ethiopian-police-university,Ethiopian Police University,Sendafa,Oromia,sandbox/outside-ET,1,0.103,1.0,0.049,1.0,1,False,0,0
+gambella-university,Gambella University,Gambella,Gambella,ET/Dessie/EthioTelecom,6,0.2,1.0,0.308,0.65,0,False,0,0
+gambella-university,Gambella University,Gambella,Gambella,sandbox/outside-ET,6,0.0,0.8,0.308,0.65,0,False,0,0
+haramaya-university,Haramaya University,Haramaya,Oromia,ET/Dessie/EthioTelecom,2,0.106,1.0,0.145,1.0,3,False,0,1
+haramaya-university,Haramaya University,Haramaya,Oromia,sandbox/outside-ET,2,0.106,1.0,0.145,1.0,3,False,0,1
+hawassa-university,Hawassa University,Hawassa,Sidama,ET/Dessie/EthioTelecom,5,0.428,1.0,0.24,1.0,3,False,0,1
+hawassa-university,Hawassa University,Hawassa,Sidama,sandbox/outside-ET,5,0.432,1.0,0.24,1.0,3,False,0,1
+injibara-university,Injibara University,Injibara,Amhara,ET/Dessie/EthioTelecom,4,0.241,1.0,0.133,1.0,1,False,0,1
+injibara-university,Injibara University,Injibara,Amhara,sandbox/outside-ET,4,0.241,1.0,0.133,1.0,1,False,0,1
+jigjiga-university,Jigjiga University,Jigjiga,Somali,ET/Dessie/EthioTelecom,20,0.2,1.0,0.235,0.85,0,False,0,0
+jigjiga-university,Jigjiga University,Jigjiga,Somali,sandbox/outside-ET,20,0.2,1.0,0.235,0.85,0,False,0,0
+jimma-university,Jimma University,Jimma,Oromia,ET/Dessie/EthioTelecom,3,0.18,1.0,0.483,1.0,3,False,1,1
+jimma-university,Jimma University,Jimma,Oromia,sandbox/outside-ET,3,0.182,1.0,0.483,1.0,3,False,1,1
+jinka-university,Jinka University,Jinka,South Ethiopia,ET/Dessie/EthioTelecom,1,0.234,1.0,0.127,1.0,5,False,0,1
+jinka-university,Jinka University,Jinka,South Ethiopia,sandbox/outside-ET,1,0.234,1.0,0.127,1.0,5,False,0,1
+kebri-dehar-university,Kebri Dehar University,Kebri Dehar,Somali,ET/Dessie/EthioTelecom,6,0.2,1.0,0.098,0.85,0,False,1,0
+kebri-dehar-university,Kebri Dehar University,Kebri Dehar,Somali,sandbox/outside-ET,6,0.2,1.0,0.098,0.85,0,False,1,0
+kotebe-university-of-education,Kotebe University of Education,Addis Ababa,Addis Ababa,ET/Dessie/EthioTelecom,1,0.04,1.0,0.133,1.0,1,False,0,1
+kotebe-university-of-education,Kotebe University of Education,Addis Ababa,Addis Ababa,sandbox/outside-ET,1,0.05,0.8,0.133,1.0,1,False,0,1
+madda-walabu-university,Madda Walabu University,Robe,Oromia,ET/Dessie/EthioTelecom,3,0.268,1.0,0.183,1.0,2,False,0,0
+madda-walabu-university,Madda Walabu University,Robe,Oromia,sandbox/outside-ET,3,0.269,1.0,0.183,1.0,2,False,0,0
+mekdela-amba-university,Mekdela Amba University,Tenta,Amhara,ET/Dessie/EthioTelecom,1,0.165,1.0,0.118,1.0,6,False,0,1
+mekdela-amba-university,Mekdela Amba University,Tenta,Amhara,sandbox/outside-ET,1,0.165,1.0,0.118,1.0,6,False,0,1
+mekelle-university,Mekelle University,Mekelle,Tigray,ET/Dessie/EthioTelecom,2,0.0,0.5,0.0,0.65,0,False,0,0
+mekelle-university,Mekelle University,Mekelle,Tigray,sandbox/outside-ET,2,0.0,0.5,0.0,0.65,0,False,0,0
+mettu-university,Mettu University,Mettu,Oromia,ET/Dessie/EthioTelecom,32,0.2,1.0,0.294,0.85,0,False,15,0
+mettu-university,Mettu University,Mettu,Oromia,sandbox/outside-ET,32,0.2,1.0,0.294,0.85,0,False,15,0
+mizan-tepi-university,Mizan-Tepi University,Mizan Teferi,South West Ethiopia,ET/Dessie/EthioTelecom,8,0.164,1.0,0.239,1.0,2,False,2,0
+mizan-tepi-university,Mizan-Tepi University,Mizan Teferi,South West Ethiopia,sandbox/outside-ET,8,0.164,1.0,0.239,1.0,2,False,2,0
+oda-bultum-university,Oda Bultum University,Chiro,Oromia,ET/Dessie/EthioTelecom,5,0.067,1.0,0.256,0.65,0,False,2,0
+oda-bultum-university,Oda Bultum University,Chiro,Oromia,sandbox/outside-ET,5,0.153,1.0,0.5,1.0,2,False,2,1
+oromia-state-university,Oromia State University,Ziway,Oromia,ET/Dessie/EthioTelecom,3,0.439,1.0,0.056,1.0,2,False,0,0
+oromia-state-university,Oromia State University,Ziway,Oromia,sandbox/outside-ET,3,0.439,1.0,0.056,1.0,2,False,0,0
+raya-university,Raya University,Maychew,Tigray,ET/Dessie/EthioTelecom,1,0.12,1.0,0.049,1.0,1,False,0,0
+raya-university,Raya University,Maychew,Tigray,sandbox/outside-ET,1,0.13,1.0,0.049,1.0,1,False,0,0
+selale-university,Selale University,Fiche,Oromia,ET/Dessie/EthioTelecom,2,0.071,1.0,0.41,1.0,2,False,0,4
+selale-university,Selale University,Fiche,Oromia,sandbox/outside-ET,2,0.071,1.0,0.41,1.0,2,False,0,4
+semera-university,Semera University,Semera,Afar,ET/Dessie/EthioTelecom,4,0.2,1.0,0.308,0.65,0,False,0,0
+semera-university,Semera University,Semera,Afar,sandbox/outside-ET,4,0.2,1.0,0.308,0.65,0,False,0,0
+university-of-gondar,University of Gondar,Gondar,Amhara,ET/Dessie/EthioTelecom,4,0.096,1.0,0.31,1.0,1,False,1,0
+university-of-gondar,University of Gondar,Gondar,Amhara,sandbox/outside-ET,4,0.096,1.0,0.243,1.0,1,False,1,0
+wachamo-university,Wachamo University,Hosaena,Central Ethiopia,ET/Dessie/EthioTelecom,2,0.0,0.5,0.0,0.65,0,False,0,0
+wachamo-university,Wachamo University,Hosaena,Central Ethiopia,sandbox/outside-ET,2,0.0,0.5,0.0,0.65,0,False,0,0
+werabe-university,Werabe University,Werabe,Central Ethiopia,ET/Dessie/EthioTelecom,2,0.275,1.0,0.31,1.0,1,False,0,4
+werabe-university,Werabe University,Werabe,Central Ethiopia,sandbox/outside-ET,2,0.279,1.0,0.31,1.0,1,False,0,4
+wolaita-sodo-university,Wolaita Sodo University,Wolaita Sodo,South Ethiopia,ET/Dessie/EthioTelecom,2,0.216,1.0,0.265,1.0,4,False,0,3
+wolaita-sodo-university,Wolaita Sodo University,Wolaita Sodo,South Ethiopia,sandbox/outside-ET,2,0.216,1.0,0.265,1.0,4,False,0,3
+woldia-university,Woldia University,Woldia,Amhara,ET/Dessie/EthioTelecom,1,0.372,1.0,0.049,1.0,3,False,0,0
+woldia-university,Woldia University,Woldia,Amhara,sandbox/outside-ET,1,0.373,1.0,0.049,1.0,3,False,0,0
+wolkite-university,Wolkite University,Wolkite,Central Ethiopia,ET/Dessie/EthioTelecom,5,0.0,1.0,0.499,1.0,0,False,4,0
+wolkite-university,Wolkite University,Wolkite,Central Ethiopia,sandbox/outside-ET,5,0.0,1.0,0.499,1.0,0,False,4,0
+wollega-university,Wollega University,Nekemte,Oromia,ET/Dessie/EthioTelecom,2,0.259,1.0,0.235,0.85,26,False,0,0
+wollega-university,Wollega University,Nekemte,Oromia,sandbox/outside-ET,2,0.264,1.0,0.235,0.85,26,False,0,0
+wollo-university,Wollo University,Dessie,Amhara,ET/Dessie/EthioTelecom,8,0.149,1.0,0.366,1.0,1,False,4,0
+wollo-university,Wollo University,Dessie,Amhara,sandbox/outside-ET,8,0.149,1.0,0.366,1.0,1,False,4,0

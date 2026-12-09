@@ -1,0 +1,3511 @@
+{
+  "method_version": "0.1",
+  "generated": "2026-12-08",
+  "weights": {
+    "external_dependency": {
+      "foreign_blocking_share": 0.3,
+      "distinct_foreign_owners": 0.2,
+      "origin_outside_home_country": 0.2,
+      "third_party_on_auth_surface": 0.2,
+      "ai_api_present": 0.1
+    },
+    "continuity_risk": {
+      "ct_issued_but_unresolved": 0.25,
+      "tls_expired_or_expiring": 0.2,
+      "unmaintained_components": 0.2,
+      "broken_references": 0.2,
+      "max_years_since_upstream": 0.15
+    }
+  },
+  "unmaintained_threshold_years": 5.0,
+  "home_country": "ET",
+  "institutions": [
+    {
+      "institution_id": "adama-science-and-technology-university",
+      "institution_name": "Adama Science and Technology University",
+      "city": "Adama",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.062,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 4,
+          "home_blocking_requests": 95,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.273,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 10.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "adama-science-and-technology-university",
+      "institution_name": "Adama Science and Technology University",
+      "city": "Adama",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.062,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 4,
+          "home_blocking_requests": 95,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.273,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 10.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "addis-ababa-science-and-technology-university",
+      "institution_name": "Addis Ababa Science and Technology University",
+      "city": "Addis Ababa",
+      "region": "Addis Ababa",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.041,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 7,
+          "home_blocking_requests": 121,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.068,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 4.5,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "addis-ababa-science-and-technology-university",
+      "institution_name": "Addis Ababa Science and Technology University",
+      "city": "Addis Ababa",
+      "region": "Addis Ababa",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.041,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 7,
+          "home_blocking_requests": 121,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.068,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 4.5,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "addis-ababa-university",
+      "institution_name": "Addis Ababa University",
+      "city": "Addis Ababa",
+      "region": "Addis Ababa",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 14,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.058,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 7,
+          "home_blocking_requests": 264,
+          "distinct_foreign_owners": [
+            "Google",
+            "Iconify"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.587,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 6,
+          "tls_expired_or_expiring_30d": 2,
+          "tls_surfaces_checked": 6,
+          "unmaintained_components": 3,
+          "max_years_since_upstream_release": 11.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "addis-ababa-university",
+      "institution_name": "Addis Ababa University",
+      "city": "Addis Ababa",
+      "region": "Addis Ababa",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 14,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.083,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 7,
+          "home_blocking_requests": 263,
+          "distinct_foreign_owners": [
+            "Google",
+            "Iconify",
+            "api.simplesvg.com"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.587,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 6,
+          "tls_expired_or_expiring_30d": 2,
+          "tls_surfaces_checked": 6,
+          "unmaintained_components": 3,
+          "max_years_since_upstream_release": 11.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "adigrat-university",
+      "institution_name": "Adigrat University",
+      "city": "Adigrat",
+      "region": "Tigray",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 38,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.216,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 2,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "adigrat-university",
+      "institution_name": "Adigrat University",
+      "city": "Adigrat",
+      "region": "Tigray",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 38,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.216,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 2,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "aksum-university",
+      "institution_name": "Aksum University",
+      "city": "Aksum",
+      "region": "Tigray",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.29,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 62,
+          "home_blocking_requests": 51,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google",
+            "Meta",
+            "Placehold",
+            "Tailwind Labs"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.139,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.7,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "aksum-university",
+      "institution_name": "Aksum University",
+      "city": "Aksum",
+      "region": "Tigray",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.29,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 62,
+          "home_blocking_requests": 51,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google",
+            "Meta",
+            "Placehold",
+            "Tailwind Labs"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.139,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.7,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "ambo-university",
+      "institution_name": "Ambo University",
+      "city": "Ambo",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.111,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 21,
+          "home_blocking_requests": 83,
+          "distinct_foreign_owners": [
+            "10.7.100.29",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.078,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 1
+        }
+      }
+    },
+    {
+      "institution_id": "ambo-university",
+      "institution_name": "Ambo University",
+      "city": "Ambo",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.111,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 21,
+          "home_blocking_requests": 83,
+          "distinct_foreign_owners": [
+            "10.7.100.29",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.078,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 1
+        }
+      }
+    },
+    {
+      "institution_id": "arba-minch-university",
+      "institution_name": "Arba Minch University",
+      "city": "Arba Minch",
+      "region": "South Ethiopia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 10,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.059,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 18,
+          "home_blocking_requests": 139,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.471,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 4,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 3,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 7.6,
+          "broken_references": 1
+        }
+      }
+    },
+    {
+      "institution_id": "arba-minch-university",
+      "institution_name": "Arba Minch University",
+      "city": "Arba Minch",
+      "region": "South Ethiopia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 10,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 49,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.604,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 4,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 7.6,
+          "broken_references": 3
+        }
+      }
+    },
+    {
+      "institution_id": "arsi-university",
+      "institution_name": "Arsi University",
+      "city": "Asella",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 6,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 13,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.196,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 2,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "arsi-university",
+      "institution_name": "Arsi University",
+      "city": "Asella",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 6,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 13,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.196,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 2,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "assosa-university",
+      "institution_name": "Assosa University",
+      "city": "Assosa",
+      "region": "Benishangul-Gumuz",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.079,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 24,
+          "home_blocking_requests": 109,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.049,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "assosa-university",
+      "institution_name": "Assosa University",
+      "city": "Assosa",
+      "region": "Benishangul-Gumuz",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.079,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 24,
+          "home_blocking_requests": 109,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.049,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "bahir-dar-university",
+      "institution_name": "Bahir Dar University",
+      "city": "Bahir Dar",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.065,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 16,
+          "home_blocking_requests": 312,
+          "distinct_foreign_owners": [
+            "Fonticons",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.197,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 2,
+          "max_years_since_upstream_release": 7.8,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "bahir-dar-university",
+      "institution_name": "Bahir Dar University",
+      "city": "Bahir Dar",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.065,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 16,
+          "home_blocking_requests": 312,
+          "distinct_foreign_owners": [
+            "Fonticons",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.197,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 2,
+          "max_years_since_upstream_release": 7.8,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "bonga-university",
+      "institution_name": "Bonga University",
+      "city": "Bonga",
+      "region": "South West Ethiopia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.138,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 22,
+          "home_blocking_requests": 82,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google",
+            "jQuery Foundation"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.274,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 4,
+          "max_years_since_upstream_release": 7.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "bonga-university",
+      "institution_name": "Bonga University",
+      "city": "Bonga",
+      "region": "South West Ethiopia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.138,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 22,
+          "home_blocking_requests": 82,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google",
+            "jQuery Foundation"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.274,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 4,
+          "max_years_since_upstream_release": 7.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "bule-hora-university",
+      "institution_name": "Bule Hora University",
+      "city": "Bule Hora",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.5,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 0,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "bule-hora-university",
+      "institution_name": "Bule Hora University",
+      "city": "Bule Hora",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.5,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 0,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "debre-berhan-university",
+      "institution_name": "Debre Berhan University",
+      "city": "Debre Berhan",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.099,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 21,
+          "home_blocking_requests": 107,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.313,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 2,
+          "max_years_since_upstream_release": 10.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "debre-berhan-university",
+      "institution_name": "Debre Berhan University",
+      "city": "Debre Berhan",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.099,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 21,
+          "home_blocking_requests": 107,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.313,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 2,
+          "max_years_since_upstream_release": 10.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "debre-markos-university",
+      "institution_name": "Debre Markos University",
+      "city": "Debre Markos",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 5,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.8,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 2,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.385,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 3,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "debre-markos-university",
+      "institution_name": "Debre Markos University",
+      "city": "Debre Markos",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 5,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 2,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.385,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 3,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "debre-tabor-university",
+      "institution_name": "Debre Tabor University",
+      "city": "Debre Tabor",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 10,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.248,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 17,
+          "home_blocking_requests": 201,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.6,
+          "third_party_hosts_on_authenticated_surfaces": [
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.4,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 4,
+          "tls_expired_or_expiring_30d": 2,
+          "tls_surfaces_checked": 4,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "debre-tabor-university",
+      "institution_name": "Debre Tabor University",
+      "city": "Debre Tabor",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 10,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.248,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 17,
+          "home_blocking_requests": 201,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.6,
+          "third_party_hosts_on_authenticated_surfaces": [
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.4,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 4,
+          "tls_expired_or_expiring_30d": 2,
+          "tls_surfaces_checked": 4,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "dembi-dolo-university",
+      "institution_name": "Dembi Dolo University",
+      "city": "Dembi Dolo",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 70,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "dembi-dolo-university",
+      "institution_name": "Dembi Dolo University",
+      "city": "Dembi Dolo",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 70,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "dilla-university",
+      "institution_name": "Dilla University",
+      "city": "Dilla",
+      "region": "Sidama",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.093,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 10,
+          "home_blocking_requests": 59,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.056,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.7,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "dilla-university",
+      "institution_name": "Dilla University",
+      "city": "Dilla",
+      "region": "Sidama",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.093,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 10,
+          "home_blocking_requests": 59,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.056,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.7,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "dire-dawa-university",
+      "institution_name": "Dire Dawa University",
+      "city": "Dire Dawa",
+      "region": "Dire Dawa",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.099,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 5,
+          "home_blocking_requests": 57,
+          "distinct_foreign_owners": [
+            "Google",
+            "direkart.com",
+            "jsDelivr"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.249,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "dire-dawa-university",
+      "institution_name": "Dire Dawa University",
+      "city": "Dire Dawa",
+      "region": "Dire Dawa",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.099,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 5,
+          "home_blocking_requests": 57,
+          "distinct_foreign_owners": [
+            "Google",
+            "direkart.com",
+            "jsDelivr"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.249,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "ethiopian-civil-service-university",
+      "institution_name": "Ethiopian Civil Service University",
+      "city": "Addis Ababa",
+      "region": "Addis Ababa",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.5,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 0,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "ethiopian-civil-service-university",
+      "institution_name": "Ethiopian Civil Service University",
+      "city": "Addis Ababa",
+      "region": "Addis Ababa",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.5,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 0,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "ethiopian-police-university",
+      "institution_name": "Ethiopian Police University",
+      "city": "Sendafa",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.104,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 31,
+          "home_blocking_requests": 86,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.049,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "ethiopian-police-university",
+      "institution_name": "Ethiopian Police University",
+      "city": "Sendafa",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.103,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 30,
+          "home_blocking_requests": 86,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.049,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "gambella-university",
+      "institution_name": "Gambella University",
+      "city": "Gambella",
+      "region": "Gambella",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 6,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 5,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.308,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 5
+        }
+      }
+    },
+    {
+      "institution_id": "gambella-university",
+      "institution_name": "Gambella University",
+      "city": "Gambella",
+      "region": "Gambella",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 6,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.8,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 5,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.308,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 5
+        }
+      }
+    },
+    {
+      "institution_id": "haramaya-university",
+      "institution_name": "Haramaya University",
+      "city": "Haramaya",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.106,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 21,
+          "home_blocking_requests": 180,
+          "distinct_foreign_owners": [
+            "Automattic",
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.145,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 7.0,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "haramaya-university",
+      "institution_name": "Haramaya University",
+      "city": "Haramaya",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.106,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 21,
+          "home_blocking_requests": 181,
+          "distinct_foreign_owners": [
+            "Automattic",
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.145,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 7.0,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "hawassa-university",
+      "institution_name": "Hawassa University",
+      "city": "Hawassa",
+      "region": "Sidama",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 5,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.428,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 78,
+          "home_blocking_requests": 129,
+          "distinct_foreign_owners": [
+            "Google",
+            "accounts.youtube.com",
+            "ipify"
+          ],
+          "origin_outside_home_country_share": 0.2,
+          "third_party_hosts_on_authenticated_surfaces": [
+            "accounts.google.com",
+            "api.ipify.org",
+            "fonts.gstatic.com",
+            "mail.google.com",
+            "www.google.com",
+            "www.gstatic.com",
+            "www.youtube.com"
+          ],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.24,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 4,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 10.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "hawassa-university",
+      "institution_name": "Hawassa University",
+      "city": "Hawassa",
+      "region": "Sidama",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 5,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.432,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 82,
+          "home_blocking_requests": 129,
+          "distinct_foreign_owners": [
+            "Google",
+            "accounts.youtube.com",
+            "ipify"
+          ],
+          "origin_outside_home_country_share": 0.2,
+          "third_party_hosts_on_authenticated_surfaces": [
+            "accounts.google.com",
+            "api.ipify.org",
+            "fonts.gstatic.com",
+            "mail.google.com",
+            "rr2---sn-xuj-5qqd.googlevideo.com",
+            "www.google.com",
+            "www.gstatic.com",
+            "www.youtube.com"
+          ],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.24,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 4,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 10.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "injibara-university",
+      "institution_name": "Injibara University",
+      "city": "Injibara",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 4,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.241,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 10,
+          "home_blocking_requests": 176,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.133,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 6.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "injibara-university",
+      "institution_name": "Injibara University",
+      "city": "Injibara",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 4,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.241,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 10,
+          "home_blocking_requests": 176,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.133,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 6.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "jigjiga-university",
+      "institution_name": "Jigjiga University",
+      "city": "Jigjiga",
+      "region": "Somali",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 20,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 33,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.235,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 15,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 6
+        }
+      }
+    },
+    {
+      "institution_id": "jigjiga-university",
+      "institution_name": "Jigjiga University",
+      "city": "Jigjiga",
+      "region": "Somali",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 20,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 33,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.235,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 15,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 6
+        }
+      }
+    },
+    {
+      "institution_id": "jimma-university",
+      "institution_name": "Jimma University",
+      "city": "Jimma",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.18,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 32,
+          "home_blocking_requests": 115,
+          "distinct_foreign_owners": [
+            "Bootstrap",
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [
+            "www.youtube.com"
+          ],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.483,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 6.2,
+          "broken_references": 1
+        }
+      }
+    },
+    {
+      "institution_id": "jimma-university",
+      "institution_name": "Jimma University",
+      "city": "Jimma",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.182,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 33,
+          "home_blocking_requests": 115,
+          "distinct_foreign_owners": [
+            "Bootstrap",
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [
+            "www.youtube.com"
+          ],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.483,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 6.2,
+          "broken_references": 1
+        }
+      }
+    },
+    {
+      "institution_id": "jinka-university",
+      "institution_name": "Jinka University",
+      "city": "Jinka",
+      "region": "South Ethiopia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.234,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 28,
+          "home_blocking_requests": 49,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Fonticons",
+            "Google",
+            "jQuery Foundation",
+            "jsDelivr"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.127,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 5.8,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "jinka-university",
+      "institution_name": "Jinka University",
+      "city": "Jinka",
+      "region": "South Ethiopia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.234,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 28,
+          "home_blocking_requests": 49,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Fonticons",
+            "Google",
+            "jQuery Foundation",
+            "jsDelivr"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.127,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 5.8,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "kebri-dehar-university",
+      "institution_name": "Kebri Dehar University",
+      "city": "Kebri Dehar",
+      "region": "Somali",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 6,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 42,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.098,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 3,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "kebri-dehar-university",
+      "institution_name": "Kebri Dehar University",
+      "city": "Kebri Dehar",
+      "region": "Somali",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 6,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 42,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.098,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 3,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "kotebe-university-of-education",
+      "institution_name": "Kotebe University of Education",
+      "city": "Addis Ababa",
+      "region": "Addis Ababa",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.04,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 5,
+          "home_blocking_requests": 96,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.133,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 6.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "kotebe-university-of-education",
+      "institution_name": "Kotebe University of Education",
+      "city": "Addis Ababa",
+      "region": "Addis Ababa",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.05,
+        "weight_coverage": 0.8,
+        "components": {
+          "foreign_blocking_requests": 5,
+          "home_blocking_requests": 94,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.133,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 6.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "madda-walabu-university",
+      "institution_name": "Madda Walabu University",
+      "city": "Robe",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.268,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 12,
+          "home_blocking_requests": 186,
+          "distinct_foreign_owners": [
+            "Google",
+            "maddauni.online"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.183,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 2
+        }
+      }
+    },
+    {
+      "institution_id": "madda-walabu-university",
+      "institution_name": "Madda Walabu University",
+      "city": "Robe",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.269,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 13,
+          "home_blocking_requests": 192,
+          "distinct_foreign_owners": [
+            "Google",
+            "maddauni.online"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.183,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 2
+        }
+      }
+    },
+    {
+      "institution_id": "mekdela-amba-university",
+      "institution_name": "Mekdela Amba University",
+      "city": "Tenta",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.165,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 7,
+          "home_blocking_requests": 133,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google",
+            "a.tile.openstreetmap.org",
+            "b.tile.openstreetmap.org",
+            "c.tile.openstreetmap.org",
+            "cdn.canvasjs.com"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.118,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 5.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "mekdela-amba-university",
+      "institution_name": "Mekdela Amba University",
+      "city": "Tenta",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.165,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 7,
+          "home_blocking_requests": 135,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google",
+            "a.tile.openstreetmap.org",
+            "b.tile.openstreetmap.org",
+            "c.tile.openstreetmap.org",
+            "cdn.canvasjs.com"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.118,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 5.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "mekelle-university",
+      "institution_name": "Mekelle University",
+      "city": "Mekelle",
+      "region": "Tigray",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.5,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 0,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "mekelle-university",
+      "institution_name": "Mekelle University",
+      "city": "Mekelle",
+      "region": "Tigray",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.5,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 0,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "mettu-university",
+      "institution_name": "Mettu University",
+      "city": "Mettu",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 32,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 21,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.294,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 15,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 9,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "mettu-university",
+      "institution_name": "Mettu University",
+      "city": "Mettu",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 32,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 21,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.294,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 15,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 9,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "mizan-tepi-university",
+      "institution_name": "Mizan-Tepi University",
+      "city": "Mizan Teferi",
+      "region": "South West Ethiopia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 8,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.164,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 16,
+          "home_blocking_requests": 26,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.239,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 2,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 4.8,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "mizan-tepi-university",
+      "institution_name": "Mizan-Tepi University",
+      "city": "Mizan Teferi",
+      "region": "South West Ethiopia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 8,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.164,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 16,
+          "home_blocking_requests": 26,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.239,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 2,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 4.8,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "oda-bultum-university",
+      "institution_name": "Oda Bultum University",
+      "city": "Chiro",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 5,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.067,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 2,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.3333333333333333,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.256,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 2,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "oda-bultum-university",
+      "institution_name": "Oda Bultum University",
+      "city": "Chiro",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 5,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.153,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 9,
+          "home_blocking_requests": 65,
+          "distinct_foreign_owners": [
+            "Bootstrap",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.3333333333333333,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.5,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 2,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 1,
+          "max_years_since_upstream_release": 6.2,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "oromia-state-university",
+      "institution_name": "Oromia State University",
+      "city": "Ziway",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.439,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 18,
+          "home_blocking_requests": 60,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [
+            "cdnjs.cloudflare.com",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.056,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 3,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.7,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "oromia-state-university",
+      "institution_name": "Oromia State University",
+      "city": "Ziway",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 3,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.439,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 18,
+          "home_blocking_requests": 60,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [
+            "cdnjs.cloudflare.com",
+            "fonts.googleapis.com",
+            "fonts.gstatic.com"
+          ],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.056,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 3,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.7,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "raya-university",
+      "institution_name": "Raya University",
+      "city": "Maychew",
+      "region": "Tigray",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.12,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 43,
+          "home_blocking_requests": 93,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.049,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "raya-university",
+      "institution_name": "Raya University",
+      "city": "Maychew",
+      "region": "Tigray",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.13,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 50,
+          "home_blocking_requests": 93,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.049,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "selale-university",
+      "institution_name": "Selale University",
+      "city": "Fiche",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.071,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 10,
+          "home_blocking_requests": 134,
+          "distinct_foreign_owners": [
+            "Google",
+            "cdn-icons-png.flaticon.com"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.41,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 4,
+          "max_years_since_upstream_release": 10.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "selale-university",
+      "institution_name": "Selale University",
+      "city": "Fiche",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.071,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 10,
+          "home_blocking_requests": 134,
+          "distinct_foreign_owners": [
+            "Google",
+            "cdn-icons-png.flaticon.com"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.41,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 4,
+          "max_years_since_upstream_release": 10.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "semera-university",
+      "institution_name": "Semera University",
+      "city": "Semera",
+      "region": "Afar",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 4,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 3,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.308,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 3
+        }
+      }
+    },
+    {
+      "institution_id": "semera-university",
+      "institution_name": "Semera University",
+      "city": "Semera",
+      "region": "Afar",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 4,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.2,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 3,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.308,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 3
+        }
+      }
+    },
+    {
+      "institution_id": "university-of-gondar",
+      "institution_name": "University of Gondar",
+      "city": "Gondar",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 4,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.096,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 2,
+          "home_blocking_requests": 140,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.3333333333333333,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.31,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 4.0,
+          "broken_references": 1
+        }
+      }
+    },
+    {
+      "institution_id": "university-of-gondar",
+      "institution_name": "University of Gondar",
+      "city": "Gondar",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 4,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.096,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 2,
+          "home_blocking_requests": 137,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.3333333333333333,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.243,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 1,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 4.0,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "wachamo-university",
+      "institution_name": "Wachamo University",
+      "city": "Hosaena",
+      "region": "Central Ethiopia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.5,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 0,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "wachamo-university",
+      "institution_name": "Wachamo University",
+      "city": "Hosaena",
+      "region": "Central Ethiopia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 0.5,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 0,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": null,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.0,
+        "weight_coverage": 0.65,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 0,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "werabe-university",
+      "institution_name": "Werabe University",
+      "city": "Werabe",
+      "region": "Central Ethiopia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.275,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 36,
+          "home_blocking_requests": 182,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.31,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 4,
+          "max_years_since_upstream_release": 10.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "werabe-university",
+      "institution_name": "Werabe University",
+      "city": "Werabe",
+      "region": "Central Ethiopia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.279,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 40,
+          "home_blocking_requests": 182,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.31,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 4,
+          "max_years_since_upstream_release": 10.6,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "wolaita-sodo-university",
+      "institution_name": "Wolaita Sodo University",
+      "city": "Wolaita Sodo",
+      "region": "South Ethiopia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.216,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 29,
+          "home_blocking_requests": 46,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google",
+            "jQuery Foundation",
+            "jsDelivr"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.265,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 3,
+          "max_years_since_upstream_release": 9.7,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "wolaita-sodo-university",
+      "institution_name": "Wolaita Sodo University",
+      "city": "Wolaita Sodo",
+      "region": "South Ethiopia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.216,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 29,
+          "home_blocking_requests": 46,
+          "distinct_foreign_owners": [
+            "Cloudflare",
+            "Google",
+            "jQuery Foundation",
+            "jsDelivr"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.265,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 3,
+          "max_years_since_upstream_release": 9.7,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "woldia-university",
+      "institution_name": "Woldia University",
+      "city": "Woldia",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.372,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 47,
+          "home_blocking_requests": 99,
+          "distinct_foreign_owners": [
+            "Google",
+            "api.userway.org",
+            "cdn.userway.org"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.049,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "woldia-university",
+      "institution_name": "Woldia University",
+      "city": "Woldia",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 1,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.373,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 48,
+          "home_blocking_requests": 99,
+          "distinct_foreign_owners": [
+            "Google",
+            "api.userway.org",
+            "cdn.userway.org"
+          ],
+          "origin_outside_home_country_share": 1.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.049,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "wolkite-university",
+      "institution_name": "Wolkite University",
+      "city": "Wolkite",
+      "region": "Central Ethiopia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 5,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 41,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.499,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 4,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "wolkite-university",
+      "institution_name": "Wolkite University",
+      "city": "Wolkite",
+      "region": "Central Ethiopia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 5,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.0,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 0,
+          "home_blocking_requests": 41,
+          "distinct_foreign_owners": [],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.499,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 4,
+          "tls_expired_or_expiring_30d": 1,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 0
+        }
+      }
+    },
+    {
+      "institution_id": "wollega-university",
+      "institution_name": "Wollega University",
+      "city": "Nekemte",
+      "region": "Oromia",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.259,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 64,
+          "home_blocking_requests": 264,
+          "distinct_foreign_owners": [
+            "Google",
+            "almondmegaron.org",
+            "apricotundercroft.org",
+            "bergamotdolmen.net",
+            "camelliabroch.net",
+            "cassiteritecashel.info",
+            "chamomilecanto.co",
+            "cuminperistyle.net",
+            "cupritepantheon.info",
+            "gabbrobarbican.info",
+            "galenaperistyle.info",
+            "gardeniatell.net",
+            "gneisskeep.info",
+            "gypsumkasbah.info",
+            "jasminetumulus.net",
+            "lemonbalmstele.net",
+            "pawpawrath.org",
+            "peppermintpylon.net",
+            "plumossuary.org",
+            "pumicebarrow.info",
+            "sphaleriteforum.info",
+            "stibnitebarrow.info",
+            "travertinetholos.info",
+            "tufacrannog.info",
+            "tuffcromlech.info",
+            "www.ski-snowboardvancouver.ca"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.235,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 14
+        }
+      }
+    },
+    {
+      "institution_id": "wollega-university",
+      "institution_name": "Wollega University",
+      "city": "Nekemte",
+      "region": "Oromia",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 2,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.264,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 71,
+          "home_blocking_requests": 264,
+          "distinct_foreign_owners": [
+            "Google",
+            "almondmegaron.org",
+            "apricotundercroft.org",
+            "bergamotdolmen.net",
+            "camelliabroch.net",
+            "cassiteritecashel.info",
+            "chamomilecanto.co",
+            "cuminperistyle.net",
+            "cupritepantheon.info",
+            "gabbrobarbican.info",
+            "galenaperistyle.info",
+            "gardeniatell.net",
+            "gneisskeep.info",
+            "gypsumkasbah.info",
+            "jasminetumulus.net",
+            "lemonbalmstele.net",
+            "pawpawrath.org",
+            "peppermintpylon.net",
+            "plumossuary.org",
+            "pumicebarrow.info",
+            "sphaleriteforum.info",
+            "stibnitebarrow.info",
+            "travertinetholos.info",
+            "tufacrannog.info",
+            "tuffcromlech.info",
+            "www.ski-snowboardvancouver.ca"
+          ],
+          "origin_outside_home_country_share": 0.0,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.235,
+        "weight_coverage": 0.85,
+        "components": {
+          "ct_issued_but_unresolved": 0,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 2,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": null,
+          "broken_references": 14
+        }
+      }
+    },
+    {
+      "institution_id": "wollo-university",
+      "institution_name": "Wollo University",
+      "city": "Dessie",
+      "region": "Amhara",
+      "vantage": "ET/Dessie/EthioTelecom",
+      "surfaces_scored": 8,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.149,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 3,
+          "home_blocking_requests": 34,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.5,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.366,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 4,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 1
+        }
+      }
+    },
+    {
+      "institution_id": "wollo-university",
+      "institution_name": "Wollo University",
+      "city": "Dessie",
+      "region": "Amhara",
+      "vantage": "sandbox/outside-ET",
+      "surfaces_scored": 8,
+      "method_version": "0.1",
+      "home_country": "ET",
+      "external_dependency": {
+        "score": 0.149,
+        "weight_coverage": 1.0,
+        "components": {
+          "foreign_blocking_requests": 3,
+          "home_blocking_requests": 34,
+          "distinct_foreign_owners": [
+            "Google"
+          ],
+          "origin_outside_home_country_share": 0.5,
+          "third_party_hosts_on_authenticated_surfaces": [],
+          "ai_api_present": false
+        }
+      },
+      "continuity_risk": {
+        "score": 0.366,
+        "weight_coverage": 1.0,
+        "components": {
+          "ct_issued_but_unresolved": 4,
+          "tls_expired_or_expiring_30d": 0,
+          "tls_surfaces_checked": 1,
+          "unmaintained_components": 0,
+          "max_years_since_upstream_release": 3.3,
+          "broken_references": 1
+        }
+      }
+    }
+  ]
+}
