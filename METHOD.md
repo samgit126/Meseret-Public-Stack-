@@ -125,3 +125,20 @@ history rather than asserted.
 - Unknown ownership counts as foreign in the dependency score, which is deliberately
   conservative. Where a host's country can be measured it is, and the measurement is
   recorded with its source.
+
+## 6. What is published, and what is held back
+
+The dataset under `data/` is published in full and names every institution measured. The
+dashboard is a narrower view: it names only institutions that have seen their own findings,
+and names a third party host only once a human has reviewed it and written a rule for it in
+`data/owners.json`.
+
+Security findings are different in kind from dependency findings and are treated differently
+everywhere. Surfaces whose kind is `infrastructure_control` are never captured, their observed
+state is withheld from the registry as well as from the dashboard, and anything of that nature
+goes privately to the institution concerned. No exceptions, and no publication of exploitable
+detail anywhere in this repository.
+
+Institutions are being notified in sequence. Two were contacted directly on 9 December 2026.
+Any institution that wants a finding discussed, corrected or withheld should write to the
+contact in `DISCLOSURE.md`.

@@ -29,21 +29,33 @@ Scanning boundary: [DISCLOSURE.md](DISCLOSURE.md)
 I work at Wollo University and I am a member of the university website development team
 and the scheduling system team. The Wollo case study therefore includes systems I help
 maintain, and the first findings published are my own institution's. Wollo's ICT
-Directorate reviews Wollo's findings before publication. Other institutions are
-published in aggregate until they have been notified individually.
+Directorate reviews Wollo's findings before publication.
+
+Every institution measured is named in the dataset under `data/`. The dashboard names
+only institutions that have seen their own findings, and shows the rest by region. Two
+institutions have been notified directly so far, on 9 December 2026, and the others are
+being contacted in sequence. If you are responsible for one of them and want to discuss
+or correct what is published, write to the address at the end of this file and it will
+be actioned.
 
 ## What is published, and what is not
 
-Two rules, enforced in `docs/build_data.py` rather than left to whoever edits the page:
+The dashboard applies two rules, enforced in `docs/build_data.py` rather than left to
+whoever edits the page:
 
 1. An institution is named on the dashboard only after it has seen its own findings.
-   Everything else keeps its region and loses its name.
+   Everything else keeps its region and loses its name. The dataset under `data/` is
+   published in full, so the dashboard is the narrower view, not the complete one.
 2. A third party host is named only once `data/owners.json` has a reviewed rule for it.
    Unreviewed hosts are counted but never named, so a suspected injection or a lookalike
    domain cannot reach the dashboard by accident. It goes to the institution instead.
 
-This project publishes dependency and continuity facts. Security findings go privately to
-the affected institution and appear nowhere here.
+This project publishes dependency and continuity facts. **Security findings go privately
+to the affected institution and appear nowhere in this repository, including in the raw
+dataset.** Surfaces whose kind is `infrastructure_control` are never captured, and their
+observed state is withheld from the registry as well. That rule holds everywhere, with no
+exceptions, and it is the part of this policy that protects people rather than
+reputations.
 
 ## How it works
 
